@@ -45,7 +45,7 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "1.72.4",
+    "@cloudflare/vite-plugin": "2.2.3",
     "@cloudflare/workers-types": "4.20260515.1",
     "@tailwindcss/postcss": "4.2.1",
     "@types/node": "22.19.19",
@@ -65,7 +65,7 @@
     "typescript": "5.9.3",
     "vinext": "1.4.9",
     "vite": "8.4.6",
-    "wrangler": "4.176.1"
+    "wrangler": "4.177.0"
   },
   "type": "module",
   "overrides": {
