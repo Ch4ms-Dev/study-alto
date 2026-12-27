@@ -1,0 +1,2123 @@
+{
+ "math0": {
+  "points": [
+   "$\\lim_{x\\to a}\\frac{f(x)-f(a)}{x-a}=f'(a)$ : une limite en $\\frac{0}{0}$ cache souvent un nombre dérivé.",
+   "$(uv)'=u'v+uv'$ ; $\\left(\\frac{u}{v}\\right)'=\\frac{u'v-uv'}{v^2}$ ; $(u^n)'=n\\,u'u^{n-1}$ ; $(\\sqrt u)'=\\frac{u'}{2\\sqrt u}$"
+  ],
+  "trick": "Forme $\\infty-\\infty$ avec des racines : multiplie par l’expression conjuguée.",
+  "trap": "À l’infini, la règle des termes de plus haut degré ne vaut que pour les polynômes et les fractions rationnelles.",
+  "method": [
+   "Repère la forme : $\\frac00$, $\\infty-\\infty$, $\\frac\\infty\\infty$ ou $0\\times\\infty$.",
+   "Choisis l’outil : factoriser, conjugué, limite usuelle ou nombre dérivé.",
+   "Calcule, puis traduis le résultat : asymptote ou tangente."
+  ],
+  "cards": [
+   [
+    "Dérivée de $\\sqrt{u}$ ?",
+    "$\\frac{u'}{2\\sqrt u}$, là où $u>0$ et $u$ est dérivable"
+   ],
+   [
+    "$\\lim_{x\\to 0}\\frac{\\sin x}{x}$ ?",
+    "$1$"
+   ],
+   [
+    "Dérivée de $\\frac{1}{u}$ ?",
+    "$-\\frac{u'}{u^2}$"
+   ],
+   [
+    "$\\lim_{x\\to0}\\frac{1-\\cos x}{x^2}$ ?",
+    "$\\frac12$"
+   ]
+  ]
+ },
+ "math1": {
+  "points": [
+   "$f$ est continue en $a$ si $\\lim_{x\\to a}f(x)=f(a)$.",
+   "TVI : si $f$ est continue sur $[a,b]$ et $f(a)\\cdot f(b)<0$, l’équation $f(x)=0$ admet au moins une solution dans $]a,b[$.",
+   "Si en plus $f$ est strictement monotone, la solution est unique."
+  ],
+  "trick": "Pour l’unicité, écris toujours les trois mots : continue, strictement monotone, changement de signe.",
+  "trap": "Oublier de citer la continuité fait perdre des points même si le calcul est juste.",
+  "method": [
+   "Montre que $f$ est continue sur $[a,b]$.",
+   "Calcule $f(a)$ et $f(b)$ et vérifie que leurs signes sont opposés.",
+   "Montre que $f$ est strictement monotone.",
+   "Conclus : l’équation $f(x)=0$ admet une solution unique $\\alpha$."
+  ],
+  "cards": [
+   [
+    "Que faut-il pour que $f(x)=0$ ait une solution unique sur $]a,b[$ ?",
+    "$f$ continue et strictement monotone sur $[a,b]$, et $f(a)\\cdot f(b)<0$"
+   ],
+   [
+    "Quelle est l’image d’un segment par une fonction continue ?",
+    "Un segment"
+   ],
+   [
+    "Continuité à droite en $a$ ?",
+    "$\\lim_{x\\to a^+}f(x)=f(a)$"
+   ],
+   [
+    "But de la dichotomie ?",
+    "Encadrer la solution en coupant l’intervalle en deux à chaque étape"
+   ]
+  ]
+ },
+ "math2": {
+  "points": [
+   "Une fonction continue et strictement monotone sur un intervalle $I$ admet une fonction réciproque définie sur $f(I)$.",
+   "$f^{-1}$ a le même sens de variation que $f$ ; leurs courbes sont symétriques par rapport à la droite $y=x$ dans un repère orthonormé.",
+   "$(f^{-1})'(y_0)=\\frac{1}{f'(x_0)}$ avec $y_0=f(x_0)$ et $f'(x_0)\\neq 0$."
+  ],
+  "trick": "Pour une limite avec $\\sqrt[3]{A}-\\sqrt[3]{B}$, utilise $a^3-b^3=(a-b)(a^2+ab+b^2)$.",
+  "trap": "L’ensemble de définition de $f^{-1}$ est $f(I)$, pas $I$.",
+  "method": [
+   "Montre que $f$ est continue et strictement monotone sur $I$.",
+   "Calcule $J=f(I)$ avec les limites aux bornes.",
+   "Pour $f^{-1}(x)$, résous $f(y)=x$ avec $y\\in I$."
+  ],
+  "cards": [
+   [
+    "Dérivée de $f^{-1}$ en $y_0=f(x_0)$ ?",
+    "$\\frac{1}{f'(x_0)}$ si $f'(x_0)\\neq 0$"
+   ],
+   [
+    "Symétrie entre $C_f$ et $C_{f^{-1}}$ ?",
+    "Par rapport à la droite $y=x$, en repère orthonormé"
+   ],
+   [
+    "$\\sqrt[n]{a}\\times\\sqrt[n]{b}$ pour $a,b\\geq0$ ?",
+    "$\\sqrt[n]{ab}$"
+   ],
+   [
+    "$a^{\\frac pq}$ pour $a>0$ ?",
+    "$\\sqrt[q]{a^p}$"
+   ]
+  ]
+ },
+ "math3": {
+  "points": [
+   "Équation de la tangente en $a$ : $y=f'(a)(x-a)+f(a)$.",
+   "Si le taux d’accroissement tend vers $\\pm\\infty$, la courbe a une demi-tangente verticale.",
+   "Dérivable en $a$ entraîne continue en $a$. La réciproque est fausse."
+  ],
+  "trick": "Aux points où la formule change (racine, valeur absolue), reviens à la définition avec la limite.",
+  "trap": "Des dérivées à gauche et à droite différentes donnent un point anguleux : $f$ n’est pas dérivable.",
+  "method": [
+   "Écris le taux $\\frac{f(x)-f(a)}{x-a}$.",
+   "Calcule sa limite à droite, puis à gauche.",
+   "Limites finies égales : dérivable. Sinon, donne les demi-tangentes."
+  ],
+  "cards": [
+   [
+    "Équation de la tangente en $a$ ?",
+    "$y=f'(a)(x-a)+f(a)$"
+   ],
+   [
+    "Exemple de fonction continue mais non dérivable en $0$ ?",
+    "$x\\mapsto |x|$"
+   ],
+   [
+    "Interprétation de $f'(a)=0$ ?",
+    "La courbe a une tangente horizontale au point d’abscisse $a$"
+   ],
+   [
+    "Dérivée de $f(u(x))$ ?",
+    "$u'(x)\\,f'(u(x))$"
+   ]
+  ]
+ },
+ "math4": {
+  "points": [
+   "Ordre conseillé : domaine, limites, branches infinies, dérivée, tableau de variations, points particuliers, courbe.",
+   "Asymptote oblique $y=ax+b$ : $\\lim_{x\\to\\infty}[f(x)-(ax+b)]=0$.",
+   "$f''$ s’annule en changeant de signe : point d’inflexion."
+  ],
+  "trick": "La position par rapport à l’asymptote ou à la tangente est le signe de la différence.",
+  "trap": "$\\lim\\frac{f(x)}{x}=0$ avec $f$ non bornée donne une branche parabolique vers $(Ox)$, pas une asymptote.",
+  "method": [
+   "Donne $D_f$ et les limites aux bornes.",
+   "Étudie les branches infinies.",
+   "Calcule $f'(x)$, son signe, puis le tableau de variations.",
+   "Trace d’abord les asymptotes et les tangentes, ensuite la courbe."
+  ],
+  "cards": [
+   [
+    "Comment trouver $a$ et $b$ d’une asymptote oblique ?",
+    "$a=\\lim\\frac{f(x)}{x}$ puis $b=\\lim[f(x)-ax]$"
+   ],
+   [
+    "$\\lim\\frac{f(x)}{x}=+\\infty$ : quelle branche ?",
+    "Branche parabolique de direction $(Oy)$"
+   ],
+   [
+    "$\\lim_{x\\to a}f(x)=\\pm\\infty$ : quelle asymptote ?",
+    "Une asymptote verticale $x=a$"
+   ],
+   [
+    "$f''\\geq0$ sur $I$ : la courbe est ?",
+    "Convexe sur $I$"
+   ]
+  ]
+ },
+ "math5": {
+  "points": [
+   "Arithmétique : $u_n=u_p+(n-p)r$. Géométrique : $v_n=v_p\\,q^{n-p}$.",
+   "Somme géométrique ($q\\neq 1$) : $S=\\text{premier terme}\\times\\frac{1-q^{N}}{1-q}$, avec $N$ le nombre de termes.",
+   "Croissante et majorée, ou décroissante et minorée : la suite converge.",
+   "$u_{n+1}=f(u_n)$ : si $f$ est continue sur $I$, $f(I)\\subset I$ et $(u_n)$ converge vers $\\ell\\in I$, alors $f(\\ell)=\\ell$."
+  ],
+  "trick": "De $u_p$ à $u_n$ il y a $n-p+1$ termes. Vérifie avec un petit exemple.",
+  "trap": "Convergente ne veut pas dire que la limite est le majorant : on doit la calculer.",
+  "method": [
+   "Montre par récurrence l’encadrement demandé.",
+   "Étudie le signe de $u_{n+1}-u_n$.",
+   "Conclus : monotone et bornée, donc convergente.",
+   "Résous $f(\\ell)=\\ell$ et garde la solution qui respecte l’encadrement."
+  ],
+  "cards": [
+   [
+    "Quand $\\lim q^n=0$ ?",
+    "Quand $-1<q<1$"
+   ],
+   [
+    "Que prouve « croissante et majorée » ?",
+    "La suite converge, sans donner sa limite"
+   ],
+   [
+    "Nombre de termes de $u_3$ à $u_{10}$ ?",
+    "$8$"
+   ],
+   [
+    "Trois étapes d’une récurrence ?",
+    "Initialisation, hérédité, conclusion"
+   ],
+   [
+    "Théorème des gendarmes ?",
+    "Si $v_n\\leq u_n\\leq w_n$ et $v_n$, $w_n$ tendent vers $\\ell$, alors $u_n$ tend vers $\\ell$"
+   ]
+  ]
+ },
+ "math6": {
+  "points": [
+   "$F$ est une primitive de $f$ sur $I$ si $F'=f$. Deux primitives diffèrent d’une constante.",
+   "$u'u^n\\to\\frac{u^{n+1}}{n+1}$ ($n\\neq -1$) ; $\\frac{u'}{\\sqrt u}\\to 2\\sqrt u$ ; $\\frac{u'}{u^2}\\to -\\frac1u$.",
+   "$\\frac{u'}{u}\\to\\ln|u|$ ; $u'e^{u}\\to e^{u}$."
+  ],
+  "trick": "Cherche d’abord $u$, puis ajuste la constante pour faire apparaître $u'$. Dérive ton résultat pour le vérifier.",
+  "trap": "Une primitive d’un produit n’est pas le produit des primitives.",
+  "method": [
+   "Cherche une expression $u$ dont la dérivée apparaît.",
+   "Écris la fonction sous la forme $k\\,u'\\,g(u)$.",
+   "Donne la primitive, puis fixe la constante avec la condition $F(x_0)=y_0$."
+  ],
+  "cards": [
+   [
+    "Primitive de $\\frac{u'}{\\sqrt u}$ ?",
+    "$2\\sqrt u$"
+   ],
+   [
+    "Primitive de $u'u^n$ ($n\\neq-1$) ?",
+    "$\\frac{u^{n+1}}{n+1}$"
+   ],
+   [
+    "Primitive de $\\cos(ax+b)$ avec $a\\neq0$ ?",
+    "$\\frac1a\\sin(ax+b)$"
+   ],
+   [
+    "Primitive de $\\frac{u'}{u}$ ?",
+    "$\\ln|u|$"
+   ]
+  ]
+ },
+ "math7": {
+  "points": [
+   "$\\ln$ est définie sur $]0,+\\infty[$, $\\ln 1=0$, $\\ln e=1$, $(\\ln x)'=\\frac1x$.",
+   "$\\ln(ab)=\\ln a+\\ln b$ ; $\\ln\\frac ab=\\ln a-\\ln b$ ; $\\ln a^n=n\\ln a$, avec $a,b>0$.",
+   "$\\lim_{x\\to+\\infty}\\frac{\\ln x}{x}=0$ ; $\\lim_{x\\to0^+}x\\ln x=0$ ; $\\lim_{x\\to 1}\\frac{\\ln x}{x-1}=1$."
+  ],
+  "trick": "Équation avec $\\ln$ : écris le domaine avant tout calcul, puis élimine les solutions hors domaine.",
+  "trap": "$\\ln(a+b)$ n’est pas $\\ln a+\\ln b$.",
+  "method": [
+   "Écris le domaine : tout ce qui est dans $\\ln$ doit être strictement positif.",
+   "Transforme avec les propriétés de $\\ln$.",
+   "Résous, puis garde seulement les solutions du domaine."
+  ],
+  "cards": [
+   [
+    "$\\lim_{x\\to0^+}x\\ln x$ ?",
+    "$0$"
+   ],
+   [
+    "Dérivée de $\\ln|u|$ ?",
+    "$\\frac{u'}{u}$"
+   ],
+   [
+    "Définition de $\\log x$ ?",
+    "$\\frac{\\ln x}{\\ln 10}$ pour $x>0$"
+   ],
+   [
+    "$\\ln x<0$ pour quels $x$ ?",
+    "$0<x<1$"
+   ],
+   [
+    "$\\lim_{x\\to0^+}\\ln x$ ?",
+    "$-\\infty$"
+   ]
+  ]
+ },
+ "math8": {
+  "points": [
+   "$z=a+ib$, $\\bar z=a-ib$, $z\\bar z=a^2+b^2=|z|^2$.",
+   "$z$ réel $\\iff \\bar z=z$ ; $z$ imaginaire pur $\\iff \\bar z=-z$.",
+   "$az^2+bz+c=0$ à coefficients réels avec $\\Delta<0$ : $z=\\frac{-b\\pm i\\sqrt{-\\Delta}}{2a}$."
+  ],
+  "trick": "Pour un quotient, multiplie en haut et en bas par le conjugué du dénominateur.",
+  "trap": "N’écris jamais $\\sqrt{\\Delta}$ quand $\\Delta<0$. Écris $i\\sqrt{-\\Delta}$.",
+  "method": [
+   "Pose $z=x+iy$ si l’équation contient $\\bar z$.",
+   "Sépare partie réelle et partie imaginaire.",
+   "Pour le second degré, calcule $\\Delta$ puis les solutions."
+  ],
+  "cards": [
+   [
+    "Solutions si $\\Delta<0$ ?",
+    "$\\frac{-b\\pm i\\sqrt{-\\Delta}}{2a}$, deux complexes conjugués"
+   ],
+   [
+    "$z\\bar z$ ?",
+    "$|z|^2$"
+   ],
+   [
+    "$\\overline{z\\,z'}$ ?",
+    "$\\bar z\\,\\bar z'$"
+   ],
+   [
+    "$|z\\,z'|$ ?",
+    "$|z|\\,|z'|$"
+   ]
+  ]
+ },
+ "math9": {
+  "points": [
+   "$e^{a+b}=e^ae^b$ ; $e^{-a}=\\frac1{e^a}$ ; $(e^u)'=u'e^u$ ; $e^x>0$ pour tout $x$.",
+   "$\\lim_{x\\to+\\infty}\\frac{e^x}{x}=+\\infty$ ; $\\lim_{x\\to-\\infty}xe^x=0$ ; $\\lim_{x\\to0}\\frac{e^x-1}{x}=1$.",
+   "$a^x=e^{x\\ln a}$ pour $a>0$."
+  ],
+  "trick": "Équation en $e^{2x}$ et $e^x$ : pose $X=e^x$ avec $X>0$.",
+  "trap": "Après $X=e^x$, rejette les solutions $X\\le 0$.",
+  "method": [
+   "Pour une limite, mets en facteur le terme dominant.",
+   "Pour dériver, écris $(e^u)'=u'e^u$.",
+   "Le signe de $f'$ ne dépend pas de $e^u$, qui est toujours positif."
+  ],
+  "cards": [
+   [
+    "$\\lim_{x\\to-\\infty}xe^x$ ?",
+    "$0$"
+   ],
+   [
+    "$\\lim_{x\\to0}\\frac{e^x-1}{x}$ ?",
+    "$1$"
+   ],
+   [
+    "$\\lim_{x\\to-\\infty}e^x$ ?",
+    "$0$"
+   ],
+   [
+    "$\\ln(e^x)$ et $e^{\\ln x}$ ?",
+    "$x$ pour tout réel ; $x$ si $x>0$"
+   ]
+  ]
+ },
+ "math10": {
+  "points": [
+   "$z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$ avec $r=|z|$.",
+   "$\\arg(zz')\\equiv\\arg z+\\arg z'\\ [2\\pi]$ ; Moivre : $(\\cos\\theta+i\\sin\\theta)^n=\\cos n\\theta+i\\sin n\\theta$.",
+   "$AB=|z_B-z_A|$ ; $(\\overrightarrow{AB},\\overrightarrow{AC})\\equiv\\arg\\frac{z_C-z_A}{z_B-z_A}\\ [2\\pi]$.",
+   "Translation : $z'=z+b$. Homothétie : $z'-\\omega=k(z-\\omega)$. Rotation : $z'-\\omega=e^{i\\theta}(z-\\omega)$."
+  ],
+  "trick": "$\\frac{z_C-z_A}{z_B-z_A}=\\pm i$ : triangle rectangle isocèle en $A$. $=e^{\\pm i\\pi/3}$ : triangle équilatéral.",
+  "trap": "$r$ doit être positif. $-2e^{i\\theta}$ n’est pas une forme trigonométrique ; écris $2e^{i(\\theta+\\pi)}$.",
+  "method": [
+   "Calcule $\\frac{z_C-z_A}{z_B-z_A}$ sous forme algébrique.",
+   "Mets ce nombre sous forme trigonométrique.",
+   "Module : rapport $\\frac{AC}{AB}$. Argument : angle en $A$."
+  ],
+  "cards": [
+   [
+    "Écriture complexe de la rotation de centre $\\Omega(\\omega)$ et d’angle $\\theta$ ?",
+    "$z'-\\omega=e^{i\\theta}(z-\\omega)$"
+   ],
+   [
+    "$\\frac{z_C-z_A}{z_B-z_A}=i$ : nature de $ABC$ ?",
+    "Rectangle isocèle en $A$"
+   ],
+   [
+    "Points $A,B,C$ alignés : condition ?",
+    "$\\frac{z_C-z_A}{z_B-z_A}\\in\\mathbb R$"
+   ],
+   [
+    "Forme exponentielle de $i$ ?",
+    "$e^{i\\frac\\pi2}$"
+   ]
+  ]
+ },
+ "math11": {
+  "points": [
+   "$\\int_a^b f(x)\\,dx=F(b)-F(a)$.",
+   "Intégration par parties : $\\int_a^b u'v=[uv]_a^b-\\int_a^b uv'$.",
+   "Aire entre $C_f$, l’axe et $x=a$, $x=b$ : $\\int_a^b|f(x)|\\,dx$ en unités d’aire.",
+   "Volume de révolution autour de $(Ox)$ : $V=\\pi\\int_a^b f(x)^2\\,dx$ en unités de volume."
+  ],
+  "trick": "Par parties avec $\\ln x$ : prends $v=\\ln x$. Avec $xe^x$ : prends $v=x$.",
+  "trap": "N’oublie pas l’unité d’aire : $1\\ \\text{u.a.}=\\|\\vec i\\|\\times\\|\\vec j\\|$ en cm².",
+  "method": [
+   "Choisis : primitive directe ou intégration par parties.",
+   "Écris les bornes à chaque étape.",
+   "Pour une aire, étudie d’abord le signe de la fonction.",
+   "Termine avec l’unité."
+  ],
+  "cards": [
+   [
+    "Formule d’intégration par parties ?",
+    "$\\int_a^b u'v=[uv]_a^b-\\int_a^b uv'$"
+   ],
+   [
+    "Valeur moyenne de $f$ sur $[a,b]$ ?",
+    "$\\frac{1}{b-a}\\int_a^b f(x)\\,dx$"
+   ],
+   [
+    "Aire entre deux courbes $C_f$ et $C_g$ ?",
+    "$\\int_a^b|f(x)-g(x)|\\,dx$ en unités d’aire"
+   ],
+   [
+    "$\\int_a^b f+\\int_b^c f$ ?",
+    "$\\int_a^c f$"
+   ]
+  ]
+ },
+ "math12": {
+  "points": [
+   "$y'=ay+b$ ($a\\neq0$) : $y=\\alpha e^{ax}-\\frac ba$.",
+   "$y''+ay'+by=0$ : résous $r^2+ar+b=0$.",
+   "$\\Delta>0$ : $\\alpha e^{r_1x}+\\beta e^{r_2x}$ ; $\\Delta=0$ : $(\\alpha x+\\beta)e^{rx}$ ; $\\Delta<0$, $r=p\\pm iq$ : $e^{px}(\\alpha\\cos qx+\\beta\\sin qx)$."
+  ],
+  "trick": "Trouve la solution générale d’abord, puis utilise les conditions initiales.",
+  "trap": "Mets l’équation sous la forme $y'=ay+b$ avant de lire $a$ et $b$.",
+  "method": [
+   "Écris l’équation sous sa forme standard.",
+   "Donne la solution générale.",
+   "Traduis les conditions initiales en équations.",
+   "Trouve les constantes et écris la solution."
+  ],
+  "cards": [
+   [
+    "Solutions de $y'=ay+b$ ?",
+    "$y=\\alpha e^{ax}-\\frac ba$, $\\alpha\\in\\mathbb R$"
+   ],
+   [
+    "Équation caractéristique de $y''+ay'+by=0$ ?",
+    "$r^2+ar+b=0$"
+   ],
+   [
+    "Solutions de $y''+\\omega^2y=0$ ?",
+    "$y=\\alpha\\cos\\omega x+\\beta\\sin\\omega x$"
+   ],
+   [
+    "Solutions de $y'=ay$ ?",
+    "$y=\\alpha e^{ax}$"
+   ]
+  ]
+ },
+ "math13": {
+  "points": [
+   "$\\vec u\\cdot\\vec v=xx'+yy'+zz'$ en repère orthonormé.",
+   "Plan de vecteur normal $\\vec n(a,b,c)$ : $ax+by+cz+d=0$. Distance : $d(M,P)=\\frac{|ax_M+by_M+cz_M+d|}{\\sqrt{a^2+b^2+c^2}}$.",
+   "Sphère de centre $\\Omega(a,b,c)$ et de rayon $R$ : $(x-a)^2+(y-b)^2+(z-c)^2=R^2$."
+  ],
+  "trick": "Sphère et plan : compare $d(\\Omega,P)$ et $R$. Si $d<R$, cercle de rayon $\\sqrt{R^2-d^2}$.",
+  "trap": "Le centre du cercle est le projeté orthogonal de $\\Omega$ sur le plan, pas $\\Omega$.",
+  "method": [
+   "Trouve un vecteur normal au plan.",
+   "Écris l’équation, puis utilise un point pour trouver $d$.",
+   "Calcule $d(\\Omega,P)$ et compare avec $R$.",
+   "Donne le point de contact ou le centre avec la droite orthogonale au plan passant par $\\Omega$."
+  ],
+  "cards": [
+   [
+    "Rayon du cercle d’intersection sphère-plan ?",
+    "$r=\\sqrt{R^2-d^2}$"
+   ],
+   [
+    "Quand le plan est-il tangent à la sphère ?",
+    "Quand $d(\\Omega,P)=R$"
+   ],
+   [
+    "$\\vec u\\cdot\\vec v=0$ signifie ?",
+    "$\\vec u$ et $\\vec v$ sont orthogonaux"
+   ],
+   [
+    "Ensemble des points $M$ avec $\\overrightarrow{MA}\\cdot\\overrightarrow{MB}=0$ ?",
+    "La sphère de diamètre $[AB]$"
+   ]
+  ]
+ },
+ "math14": {
+  "points": [
+   "$\\vec u\\wedge\\vec v$ est orthogonal à $\\vec u$ et à $\\vec v$.",
+   "$A,B,C$ non alignés $\\iff\\overrightarrow{AB}\\wedge\\overrightarrow{AC}\\neq\\vec0$ ; ce vecteur est alors normal au plan $(ABC)$.",
+   "Aire du triangle : $\\frac12\\|\\overrightarrow{AB}\\wedge\\overrightarrow{AC}\\|$. Distance point-droite : $\\frac{\\|\\overrightarrow{AM}\\wedge\\vec u\\|}{\\|\\vec u\\|}$."
+  ],
+  "trick": "Vérifie ton produit vectoriel : son produit scalaire avec $\\overrightarrow{AB}$ doit donner $0$.",
+  "trap": "La deuxième coordonnée porte un signe moins dans le développement. C’est l’erreur classique.",
+  "method": [
+   "Calcule $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$.",
+   "Calcule leur produit vectoriel.",
+   "Déduis-en un vecteur normal au plan $(ABC)$, puis son équation.",
+   "Utilise la norme pour une aire ou une distance."
+  ],
+  "cards": [
+   [
+    "Aire de $ABC$ ?",
+    "$\\frac12\\|\\overrightarrow{AB}\\wedge\\overrightarrow{AC}\\|$"
+   ],
+   [
+    "Distance de $M$ à la droite $D(A,\\vec u)$ ?",
+    "$\\frac{\\|\\overrightarrow{AM}\\wedge\\vec u\\|}{\\|\\vec u\\|}$"
+   ],
+   [
+    "$\\vec u\\wedge\\vec v=\\vec0$ signifie ?",
+    "$\\vec u$ et $\\vec v$ sont colinéaires"
+   ],
+   [
+    "$\\vec v\\wedge\\vec u$ ?",
+    "$-\\vec u\\wedge\\vec v$"
+   ]
+  ]
+ },
+ "math15": {
+  "points": [
+   "Tirage successif avec remise : $n^p$. Sans remise : $A_n^p=\\frac{n!}{(n-p)!}$. Simultané : $C_n^p=\\frac{n!}{p!(n-p)!}$.",
+   "$C_n^0=C_n^n=1$ ; $C_n^p=C_n^{n-p}$."
+  ],
+  "trick": "Pose deux questions : l’ordre compte-t-il ? peut-on répéter ?",
+  "trap": "« Au moins un » se calcule presque toujours par le contraire.",
+  "method": [
+   "Identifie le tirage : simultané, successif avec ou sans remise.",
+   "Écris le nombre total de tirages.",
+   "Sépare en cas disjoints et additionne.",
+   "Pour des choix successifs, multiplie."
+  ],
+  "cards": [
+   [
+    "Tirage simultané de $p$ boules parmi $n$ ?",
+    "$C_n^p$"
+   ],
+   [
+    "Tirage successif sans remise ?",
+    "$A_n^p$"
+   ],
+   [
+    "$n!$ compte quoi ?",
+    "Les permutations de $n$ éléments distincts"
+   ],
+   [
+    "$C_n^1$ ?",
+    "$n$"
+   ]
+  ]
+ },
+ "math16": {
+  "points": [
+   "$p(A)=\\frac{\\text{cas favorables}}{\\text{cas possibles}}$ si équiprobabilité ; $p(\\bar A)=1-p(A)$.",
+   "$p_A(B)=\\frac{p(A\\cap B)}{p(A)}$. Indépendance : $p(A\\cap B)=p(A)\\,p(B)$.",
+   "Loi binomiale : $p(X=k)=C_n^kp^k(1-p)^{n-k}$, $E(X)=np$, $V(X)=np(1-p)$."
+  ],
+  "trick": "La somme des probabilités de la loi de $X$ vaut $1$ : vérifie toujours.",
+  "trap": "Incompatibles et indépendants sont deux notions différentes.",
+  "method": [
+   "Donne le nombre de cas possibles.",
+   "Liste les valeurs de $X$.",
+   "Calcule chaque probabilité et vérifie que la somme vaut $1$.",
+   "Calcule $E(X)=\\sum x_ip_i$."
+  ],
+  "cards": [
+   [
+    "$E(X)$ pour une loi binomiale $(n,p)$ ?",
+    "$np$"
+   ],
+   [
+    "Définition de $p_A(B)$ ?",
+    "$\\frac{p(A\\cap B)}{p(A)}$ avec $p(A)\\neq0$"
+   ],
+   [
+    "Variance de $X$ ?",
+    "$V(X)=E(X^2)-E(X)^2$"
+   ],
+   [
+    "$p(A\\cup B)$ ?",
+    "$p(A)+p(B)-p(A\\cap B)$"
+   ]
+  ]
+ },
+ "pc0": {
+  "points": [
+   "Une onde transporte de l’énergie sans transporter de matière. $v=\\frac{d}{\\Delta t}$.",
+   "Transversale : perturbation perpendiculaire à la propagation. Longitudinale : parallèle.",
+   "Retard de M par rapport à S : $\\tau=\\frac{SM}{v}$, donc $y_M(t)=y_S(t-\\tau)$."
+  ],
+  "trick": "Sur une photo de la corde, le front est le point le plus loin de la source.",
+  "trap": "La célérité dépend du milieu, pas de l’amplitude de la perturbation.",
+  "method": [
+   "Repère la source et le sens de propagation.",
+   "Lis la distance $d$ et la durée $\\Delta t$ sur le document.",
+   "Calcule $v=\\frac{d}{\\Delta t}$ avec les unités SI."
+  ],
+  "cards": [
+   [
+    "Le son dans l’air : onde transversale ou longitudinale ?",
+    "Longitudinale"
+   ],
+   [
+    "Relation entre $y_M$ et $y_S$ ?",
+    "$y_M(t)=y_S(t-\\tau)$ avec $\\tau=\\frac{SM}{v}$"
+   ],
+   [
+    "Une onde mécanique se propage-t-elle dans le vide ?",
+    "Non, elle a besoin d’un milieu matériel"
+   ],
+   [
+    "Définition d’une onde transversale ?",
+    "La perturbation est perpendiculaire à la direction de propagation"
+   ]
+  ]
+ },
+ "pc1": {
+  "points": [
+   "Période temporelle $T$, période spatiale $\\lambda$ : $\\lambda=vT=\\frac{v}{N}$.",
+   "Deux points sont en phase si $d=k\\lambda$, en opposition si $d=(2k+1)\\frac\\lambda2$.",
+   "Diffraction si la dimension de l’ouverture est du même ordre que $\\lambda$ ou plus petite."
+  ],
+  "trick": "Mesure plusieurs longueurs d’onde puis divise : l’erreur diminue.",
+  "trap": "$N$ est imposée par la source. En changeant de milieu, $\\lambda$ et $v$ changent, pas $N$.",
+  "method": [
+   "Lis $T$ sur l’oscillogramme ou $\\lambda$ sur la photo.",
+   "Utilise $v=\\lambda N$.",
+   "Compare la distance entre deux points à $\\lambda$ pour conclure sur leur phase."
+  ],
+  "cards": [
+   [
+    "Condition pour deux points en phase ?",
+    "$d=k\\lambda$, $k$ entier"
+   ],
+   [
+    "Milieu dispersif ?",
+    "Milieu où la célérité dépend de la fréquence"
+   ],
+   [
+    "Unité de $\\lambda$ ?",
+    "Le mètre"
+   ],
+   [
+    "Condition pour deux points en opposition de phase ?",
+    "$d=(2k+1)\\frac\\lambda2$, $k$ entier"
+   ]
+  ]
+ },
+ "pc2": {
+  "points": [
+   "Fente de largeur $a$ : $\\theta=\\frac\\lambda a$, avec $\\theta$ en rad. Tache centrale : $L=\\frac{2\\lambda D}{a}$.",
+   "$n=\\frac cv$ ; $\\lambda=\\frac{\\lambda_0}{n}$, avec $\\lambda_0$ la longueur d’onde dans le vide.",
+   "Prisme : $\\sin i=n\\sin r$ ; $\\sin i'=n\\sin r'$ ; $A=r+r'$ ; $D=i+i'-A$."
+  ],
+  "trick": "$\\theta=f(\\frac1a)$ est une droite passant par l’origine, de pente $\\lambda$.",
+  "trap": "$\\theta$ est la demi-ouverture de la tache centrale, pas l’angle total.",
+  "method": [
+   "Fais un schéma avec $a$, $D$, $L$ et $\\theta$.",
+   "Écris $\\tan\\theta\\approx\\theta=\\frac{L}{2D}$.",
+   "Écris $\\theta=\\frac\\lambda a$, puis isole la grandeur demandée."
+  ],
+  "cards": [
+   [
+    "Largeur de la tache centrale ?",
+    "$L=\\frac{2\\lambda D}{a}$"
+   ],
+   [
+    "Que devient la fréquence d’une lumière qui entre dans le verre ?",
+    "Elle ne change pas"
+   ],
+   [
+    "Domaine visible dans le vide ?",
+    "Environ 400 nm à 800 nm"
+   ],
+   [
+    "Que montre la diffraction de la lumière ?",
+    "Son caractère ondulatoire"
+   ]
+  ]
+ },
+ "pc3": {
+  "points": [
+   "Oxydant : capte des électrons. Réducteur : en cède.",
+   "Facteurs cinétiques : température et concentration initiale des réactifs. Un catalyseur accélère la réaction."
+  ],
+  "trick": "Équilibre une demi-équation dans l’ordre : atomes, O avec H₂O, H avec H⁺, charges avec e⁻.",
+  "trap": "Un catalyseur ne change ni l’état final ni le bilan de la réaction.",
+  "method": [
+   "Écris les deux demi-équations.",
+   "Multiplie pour égaliser les électrons.",
+   "Additionne et vérifie les atomes et les charges.",
+   "Pour comparer deux expériences, change un seul facteur à la fois."
+  ],
+  "cards": [
+   [
+    "Deux facteurs cinétiques ?",
+    "La température et la concentration initiale des réactifs"
+   ],
+   [
+    "Qu’est-ce qu’un réducteur ?",
+    "Une espèce capable de céder des électrons"
+   ],
+   [
+    "Que fait une trempe ?",
+    "Elle ralentit fortement la réaction par refroidissement ou dilution"
+   ],
+   [
+    "Qu’est-ce qu’un oxydant ?",
+    "Une espèce capable de capter des électrons"
+   ]
+  ]
+ },
+ "pc4": {
+  "points": [
+   "Vitesse volumique : $v=\\frac1V\\frac{dx}{dt}$, en $\\text{mol·L}^{-1}\\text{·s}^{-1}$ si $V$ est en L.",
+   "$t_{1/2}$ : durée au bout de laquelle $x=\\frac{x_f}{2}$.",
+   "Suivi possible par conductimétrie, pression, dosage ou volume de gaz."
+  ],
+  "trick": "Pour la vitesse, trace la tangente et choisis deux points de la tangente, pas de la courbe.",
+  "trap": "$t_{1/2}$ se lit à $\\frac{x_f}{2}$, pas à la moitié du temps final.",
+  "method": [
+   "Dresse le tableau d’avancement.",
+   "Exprime la grandeur mesurée en fonction de $x$.",
+   "Trace la tangente et calcule la vitesse.",
+   "Lis $t_{1/2}$ à $\\frac{x_f}{2}$."
+  ],
+  "cards": [
+   [
+    "Expression de la vitesse volumique ?",
+    "$v=\\frac1V\\frac{dx}{dt}$"
+   ],
+   [
+    "Pourquoi la vitesse diminue-t-elle ?",
+    "Les concentrations des réactifs diminuent"
+   ],
+   [
+    "Quand la vitesse est-elle maximale en général ?",
+    "À $t=0$, quand les concentrations des réactifs sont les plus grandes"
+   ],
+   [
+    "Unité de la vitesse volumique ?",
+    "$\\text{mol·L}^{-1}\\text{·s}^{-1}$ ou $\\text{mol·m}^{-3}\\text{·s}^{-1}$"
+   ]
+  ]
+ },
+ "pc5": {
+  "points": [
+   "Lois de Soddy : conservation de $A$ et de $Z$.",
+   "Décroissance : $N=N_0e^{-\\lambda t}$ ; activité $a=\\lambda N=a_0e^{-\\lambda t}$ ; demi-vie $t_{1/2}=\\frac{\\ln2}{\\lambda}$ ; constante de temps $\\tau=\\frac1\\lambda$.",
+   "$\\alpha$ : ${}^4_2\\text{He}$ ; $\\beta^-$ : ${}^{\\;0}_{-1}e$ ; $\\beta^+$ : ${}^0_1e$."
+  ],
+  "trick": "Datation, par exemple au carbone 14 : $t=\\frac{t_{1/2}}{\\ln2}\\ln\\frac{a_0}{a}$.",
+  "trap": "Pour calculer $a=\\lambda N$ en Bq, $\\lambda$ doit être en $\\text{s}^{-1}$.",
+  "method": [
+   "Écris l’équation avec la conservation de $A$ et de $Z$.",
+   "Calcule $\\lambda$ à partir de $t_{1/2}$.",
+   "Utilise $N=\\frac{m}{M}N_A$ si on donne une masse.",
+   "Applique la loi de décroissance."
+  ],
+  "cards": [
+   [
+    "Lien entre la demi-vie $t_{1/2}$ et $\\lambda$ ?",
+    "$t_{1/2}=\\frac{\\ln 2}{\\lambda}$"
+   ],
+   [
+    "Que se passe-t-il dans le noyau en $\\beta^-$ ?",
+    "Un neutron se transforme en proton avec émission d’un électron"
+   ],
+   [
+    "Unité de l’activité ?",
+    "Le becquerel (Bq), une désintégration par seconde"
+   ],
+   [
+    "Particule émise en radioactivité $\\alpha$ ?",
+    "Un noyau d’hélium ${}^4_2\\text{He}$"
+   ]
+  ]
+ },
+ "pc6": {
+  "points": [
+   "Défaut de masse : $\\Delta m=Zm_p+(A-Z)m_n-m(X)$ ; $E_\\ell=\\Delta m\\,c^2$.",
+   "Plus $\\frac{E_\\ell}{A}$ est grande, plus le noyau est stable.",
+   "$\\Delta E=[m(\\text{produits})-m(\\text{réactifs})]c^2$. Négatif : énergie libérée."
+  ],
+  "trick": "$1\\ u=931{,}5\\ \\text{MeV}/c^2$ : calcule en $u$ puis multiplie par $931{,}5$.",
+  "trap": "Compare les noyaux avec $\\frac{E_\\ell}{A}$, jamais avec $E_\\ell$ seule.",
+  "method": [
+   "Écris l’équation de la réaction nucléaire.",
+   "Calcule $\\Delta m$ en $u$ avec tous les chiffres donnés.",
+   "Convertis avec $931{,}5\\ \\text{MeV}/c^2$.",
+   "Pour une masse $m$, multiplie par le nombre de noyaux."
+  ],
+  "cards": [
+   [
+    "Critère de stabilité entre deux noyaux ?",
+    "Le plus grand $\\frac{E_\\ell}{A}$"
+   ],
+   [
+    "Fission ou fusion pour les noyaux légers ?",
+    "Fusion"
+   ],
+   [
+    "Que représente la courbe d’Aston ?",
+    "$-\\frac{E_\\ell}{A}$ en fonction de $A$"
+   ],
+   [
+    "Unité usuelle de l’énergie de liaison par nucléon ?",
+    "MeV par nucléon"
+   ]
+  ]
+ },
+ "pc7": {
+  "points": [
+   "$\\text{pH}=-\\log[H_3O^+]$, donc $[H_3O^+]=10^{-\\text{pH}}$ (concentration en mol/L).",
+   "Taux d’avancement final : $\\tau=\\frac{x_f}{x_m}$. Limitée si $\\tau<1$, totale si $\\tau=1$.",
+   "À l’équilibre, les deux réactions inverses continuent à la même vitesse."
+  ],
+  "trick": "Acide avec l’eau : $\\tau=\\frac{10^{-\\text{pH}}}{C}$.",
+  "trap": "Équilibre ne veut pas dire arrêt des réactions : il est dynamique.",
+  "method": [
+   "Dresse le tableau d’avancement.",
+   "Calcule $x_m$ avec le réactif limitant.",
+   "Calcule $x_f$ avec le pH ou la conductivité.",
+   "Calcule $\\tau$ et conclus."
+  ],
+  "cards": [
+   [
+    "$\\tau$ pour un acide de concentration $C$ dans l’eau ?",
+    "$\\tau=\\frac{10^{-\\text{pH}}}{C}$"
+   ],
+   [
+    "Que signifie équilibre dynamique ?",
+    "Les réactions directe et inverse ont la même vitesse"
+   ],
+   [
+    "Relation de la conductivité ?",
+    "$\\sigma=\\sum\\lambda_i[X_i]$ avec les concentrations en $\\text{mol·m}^{-3}$"
+   ],
+   [
+    "Qu’est-ce qu’un acide selon Brönsted ?",
+    "Une espèce capable de céder un proton $H^+$"
+   ]
+  ]
+ },
+ "pc8": {
+  "points": [
+   "$aA+bB\\rightleftharpoons cC+dD$ : $Q_r=\\frac{[C]^c[D]^d}{[A]^a[B]^b}$. À l’équilibre $Q_{r,éq}=K$.",
+   "$K$ ne dépend que de la température.",
+   "$\\tau$ dépend de $K$ et de l’état initial."
+  ],
+  "trick": "L’eau solvant et les solides n’apparaissent pas dans $Q_r$.",
+  "trap": "Diluer un acide faible change $\\tau$, pas $K$.",
+  "method": [
+   "Écris l’équation, puis l’expression de $Q_r$.",
+   "Exprime les concentrations à l’équilibre avec $x_f$.",
+   "Remplace pour trouver $K$.",
+   "Commente : $K$ dépend seulement de la température."
+  ],
+  "cards": [
+   [
+    "De quoi dépend $K$ ?",
+    "De la température seulement"
+   ],
+   [
+    "Effet de la dilution sur $\\tau$ d’un acide faible ?",
+    "$\\tau$ augmente"
+   ],
+   [
+    "$K$ pour un acide de concentration $C$ avec $\\tau$ ?",
+    "$K_A=\\frac{C\\tau^2}{1-\\tau}$"
+   ],
+   [
+    "$K$ change-t-elle avec l’état initial ?",
+    "Non"
+   ]
+  ]
+ },
+ "pc9": {
+  "points": [
+   "$i=\\frac{dq}{dt}$ ; $q=Cu_C$ ; donc $i=C\\frac{du_C}{dt}$.",
+   "Charge : $u_C=E(1-e^{-t/\\tau})$. Décharge : $u_C=Ee^{-t/\\tau}$. $\\tau=RC$.",
+   "Énergie : $E_e=\\frac12Cu_C^2=\\frac{q^2}{2C}$."
+  ],
+  "trick": "À $t=\\tau$ : $u_C=0{,}63E$ en charge, $0{,}37E$ en décharge. Régime permanent après environ $5\\tau$.",
+  "trap": "$u_C$ est continue, mais $i$ peut changer brusquement à la fermeture.",
+  "method": [
+   "Écris la loi d’additivité des tensions.",
+   "Remplace $i$ par $C\\frac{du_C}{dt}$.",
+   "Propose la solution et trouve $A$, $B$ et $\\tau$ par identification.",
+   "Lis $\\tau$ sur la courbe : tangente ou 63 %."
+  ],
+  "cards": [
+   [
+    "Constante de temps du dipôle RC ?",
+    "$\\tau=RC$"
+   ],
+   [
+    "Valeur de $u_C$ à $t=\\tau$ en charge ?",
+    "$0{,}63E$"
+   ],
+   [
+    "Énergie d’un condensateur ?",
+    "$\\frac12Cu_C^2$"
+   ],
+   [
+    "Équation différentielle en charge ?",
+    "$RC\\frac{du_C}{dt}+u_C=E$"
+   ],
+   [
+    "Dimension de $RC$ ?",
+    "Un temps"
+   ]
+  ]
+ },
+ "pc10": {
+  "points": [
+   "Bobine : $u_L=ri+L\\frac{di}{dt}$. Énergie : $E_m=\\frac12Li^2$.",
+   "Établissement : $i=I_p(1-e^{-t/\\tau})$ avec $I_p=\\frac{E}{R+r}$ et $\\tau=\\frac{L}{R+r}$.",
+   "Rupture : $i=I_pe^{-t/\\tau}$."
+  ],
+  "trick": "En régime permanent, $\\frac{di}{dt}=0$ : la bobine se comporte comme une résistance $r$.",
+  "trap": "N’oublie pas $r$ dans la résistance totale.",
+  "method": [
+   "Écris la loi d’additivité des tensions.",
+   "Remplace $u_L$ par $ri+L\\frac{di}{dt}$.",
+   "Vérifie la solution et identifie $\\tau$ et $I_p$.",
+   "Utilise le régime permanent pour trouver $r$."
+  ],
+  "cards": [
+   [
+    "Constante de temps du dipôle RL ?",
+    "$\\tau=\\frac{L}{R_{totale}}$"
+   ],
+   [
+    "Que retarde la bobine ?",
+    "L’établissement et l’annulation du courant ; $i$ est continue"
+   ],
+   [
+    "Équation différentielle à l’établissement ?",
+    "$L\\frac{di}{dt}+(R+r)i=E$"
+   ],
+   [
+    "Unité de l’inductance ?",
+    "Le henry (H)"
+   ]
+  ]
+ },
+ "pc11": {
+  "points": [
+   "Équation (R = 0) : $\\frac{d^2u_C}{dt^2}+\\frac{1}{LC}u_C=0$. $T_0=2\\pi\\sqrt{LC}$.",
+   "Régimes : pseudo-périodique, critique, apériodique selon la résistance.",
+   "$E_T=\\frac12Cu_C^2+\\frac12Li^2$ ; $\\frac{dE_T}{dt}=-Ri^2$."
+  ],
+  "trick": "Quand $u_C$ est maximale, $i=0$ : toute l’énergie est dans le condensateur.",
+  "trap": "Les énergies oscillent avec la période $\\frac{T_0}{2}$, pas $T_0$.",
+  "method": [
+   "Écris $u_L+u_C=0$ (ou avec $Ri$).",
+   "Établis l’équation différentielle.",
+   "Vérifie la solution et trouve $T_0$.",
+   "Pour l’énergie, compare deux instants et déduis la perte."
+  ],
+  "cards": [
+   [
+    "Période propre du circuit LC ?",
+    "$T_0=2\\pi\\sqrt{LC}$"
+   ],
+   [
+    "Rôle du dispositif d’entretien ?",
+    "Compenser l’énergie perdue par effet Joule"
+   ],
+   [
+    "Pourquoi les oscillations s’amortissent-elles ?",
+    "L’énergie est dissipée par effet Joule dans la résistance"
+   ],
+   [
+    "Solution quand $R=0$ ?",
+    "$u_C=U_m\\cos\\left(\\frac{2\\pi}{T_0}t+\\varphi\\right)$"
+   ]
+  ]
+ },
+ "pc12": {
+  "points": [
+   "La porteuse a une haute fréquence $F_p$, le signal modulant une basse fréquence $f_s$.",
+   "Taux de modulation : $m=\\frac{U_{max}-U_{min}}{U_{max}+U_{min}}$. Bonne modulation : $m<1$ et $F_p\\geq10f_s$.",
+   "Détection d’enveloppe : $T_p\\ll RC<T_s$."
+  ],
+  "trick": "Circuit d’accord : $N_0=\\frac{1}{2\\pi\\sqrt{LC}}$ doit être égal à $F_p$.",
+  "trap": "$m>1$ donne une surmodulation : l’enveloppe n’a plus la forme du signal.",
+  "method": [
+   "Lis $U_{max}$ et $U_{min}$ sur l’enveloppe.",
+   "Calcule $m$ et compare à $1$.",
+   "Vérifie $F_p\\gg f_s$.",
+   "Pour le détecteur, encadre $R$ avec $T_p\\ll RC<T_s$."
+  ],
+  "cards": [
+   [
+    "Conditions d’une bonne modulation ?",
+    "$m<1$ et $F_p\\gg f_s$"
+   ],
+   [
+    "Rôle du dernier filtre à la réception ?",
+    "Supprimer la composante continue"
+   ],
+   [
+    "Pourquoi moduler un signal ?",
+    "Un signal basse fréquence se propage mal et demanderait une antenne trop grande"
+   ],
+   [
+    "Composant du détecteur d’enveloppe avec $R$ et $C$ ?",
+    "Une diode"
+   ]
+  ]
+ },
+ "pc13": {
+  "points": [
+   "Couple $AH/A^-$ : $K_A=\\frac{[A^-][H_3O^+]}{[AH]}$ ; $pK_A=-\\log K_A$.",
+   "$\\text{pH}=pK_A+\\log\\frac{[A^-]}{[AH]}$.",
+   "$K_e=[H_3O^+][HO^-]=10^{-14}$ à 25 °C."
+  ],
+  "trick": "$\\text{pH}<pK_A$ : $AH$ domine. $\\text{pH}>pK_A$ : $A^-$ domine.",
+  "trap": "À concentration égale, plus $pK_A$ est petit, plus l’acide est fort.",
+  "method": [
+   "Repère les deux couples acide/base.",
+   "Écris $K=\\frac{K_{A1}}{K_{A2}}$, soit $K=10^{pK_{A2}-pK_{A1}}$.",
+   "Place les espèces sur un diagramme de prédominance.",
+   "Compare le pH et $pK_A$."
+  ],
+  "cards": [
+   [
+    "$\\text{pH}=pK_A$ signifie ?",
+    "$[AH]=[A^-]$"
+   ],
+   [
+    "Produit ionique de l’eau à 25 °C ?",
+    "$K_e=10^{-14}$"
+   ],
+   [
+    "Acide fort dans l’eau : $\\tau$ ?",
+    "$\\tau=1$"
+   ],
+   [
+    "Solution neutre à 25 °C ?",
+    "$\\text{pH}=7$"
+   ]
+  ]
+ },
+ "pc14": {
+  "points": [
+   "À l’équivalence, pour une réaction 1:1 : $C_AV_A=C_BV_{BE}$.",
+   "Acide faible par base forte : $\\text{pH}_E>7$. Base faible par acide fort : $\\text{pH}_E<7$. Fort par fort : $\\text{pH}_E=7$ à 25 °C.",
+   "À la demi-équivalence d’un acide faible : $\\text{pH}=pK_A$."
+  ],
+  "trick": "Indicateur coloré : sa zone de virage doit contenir $\\text{pH}_E$.",
+  "trap": "La réaction de titrage doit être rapide et totale. Dis-le dans ta réponse.",
+  "method": [
+   "Écris l’équation du titrage.",
+   "Trouve l’équivalence : tangentes parallèles ou maximum de $\\frac{d\\text{pH}}{dV}$.",
+   "Applique la relation à l’équivalence.",
+   "Choisis l’indicateur avec $\\text{pH}_E$."
+  ],
+  "cards": [
+   [
+    "Relation à l’équivalence (1:1) ?",
+    "$C_AV_A=C_BV_{BE}$"
+   ],
+   [
+    "pH à la demi-équivalence d’un acide faible ?",
+    "$pK_A$"
+   ],
+   [
+    "Définition de l’équivalence ?",
+    "Les réactifs sont mélangés dans les proportions stœchiométriques"
+   ],
+   [
+    "Réactif limitant avant l’équivalence ?",
+    "Le réactif titrant, versé à la burette"
+   ]
+  ]
+ },
+ "pc15": {
+  "points": [
+   "2e loi, dans un référentiel galiléen : $\\sum\\vec F_{ext}=m\\vec a_G$.",
+   "3e loi : $\\vec F_{A/B}=-\\vec F_{B/A}$.",
+   "$\\vec a=\\frac{v^2}{R}\\vec n+\\frac{dv}{dt}\\vec u$ dans la base de Frenet."
+  ],
+  "trick": "Méthode : système, référentiel, bilan des forces, schéma, 2e loi, projection.",
+  "trap": "Projeter avant de choisir et dessiner le repère est la source principale d’erreurs de signe.",
+  "method": [
+   "Définis le système.",
+   "Choisis un référentiel galiléen.",
+   "Fais le bilan des forces et un schéma.",
+   "Écris la 2e loi et projette sur les axes.",
+   "Déduis l’accélération, puis les équations horaires."
+  ],
+  "cards": [
+   [
+    "Énoncé de la 2e loi de Newton ?",
+    "Dans un référentiel galiléen, $\\sum\\vec F_{ext}=m\\vec a_G$"
+   ],
+   [
+    "Accélération normale ?",
+    "$a_n=\\frac{v^2}{R}$"
+   ],
+   [
+    "1re loi de Newton ?",
+    "Si $\\sum\\vec F_{ext}=\\vec0$, le centre d’inertie est au repos ou en mouvement rectiligne uniforme"
+   ],
+   [
+    "Unité du newton en unités SI ?",
+    "$\\text{kg·m·s}^{-2}$"
+   ]
+  ]
+ },
+ "pc16": {
+  "points": [
+   "Chute libre : seule la force de pesanteur agit, donc $\\vec a=\\vec g$.",
+   "Axe vers le bas : $v=gt+v_0$ ; $y=\\frac12gt^2+v_0t+y_0$.",
+   "Indépendance de la masse."
+  ],
+  "trick": "Choisis le sens de l’axe une fois, puis garde-le : seul le signe de $g$ change.",
+  "trap": "« Chute libre » ne veut pas dire « sans vitesse initiale ».",
+  "method": [
+   "Oriente l’axe et fixe l’origine.",
+   "Écris $a=g$ ou $a=-g$ selon l’axe.",
+   "Intègre deux fois avec les conditions initiales.",
+   "Élimine $t$ si on demande une vitesse à une hauteur."
+  ],
+  "cards": [
+   [
+    "Accélération en chute libre ?",
+    "$\\vec g$, quelle que soit la masse"
+   ],
+   [
+    "$v(t)$ sans vitesse initiale, axe vers le bas ?",
+    "$v=gt$"
+   ],
+   [
+    "$v^2$ après une chute de hauteur $h$ sans vitesse initiale ?",
+    "$v^2=2gh$"
+   ],
+   [
+    "Forces négligées en chute libre ?",
+    "Les frottements et la poussée d’Archimède"
+   ]
+  ]
+ },
+ "pc17": {
+  "points": [
+   "Forces : poids, poussée d’Archimède $F_A=\\rho_fVg$, frottement $f=kv^n$.",
+   "Équation : $\\frac{dv}{dt}=A-Bv^n$. Vitesse limite : $v_\\ell=\\left(\\frac AB\\right)^{1/n}$.",
+   "Temps caractéristique : $\\tau=\\frac{v_\\ell}{a_0}$."
+  ],
+  "trick": "Euler : $v_{i+1}=v_i+a_i\\Delta t$ avec $a_i=A-Bv_i^n$.",
+  "trap": "À la vitesse limite, l’accélération est nulle, pas la vitesse.",
+  "method": [
+   "Fais le bilan : poids, Archimède, frottement.",
+   "Projette et mets sous la forme $\\frac{dv}{dt}=A-Bv^n$.",
+   "Trouve $v_\\ell$ avec $\\frac{dv}{dt}=0$.",
+   "Calcule la ligne suivante du tableau d’Euler."
+  ],
+  "cards": [
+   [
+    "Comment trouver $v_\\ell$ ?",
+    "On pose $\\frac{dv}{dt}=0$"
+   ],
+   [
+    "Formule d’Euler ?",
+    "$v_{i+1}=v_i+a_i\\,\\Delta t$"
+   ],
+   [
+    "Accélération initiale sans vitesse initiale ?",
+    "$a_0=A$"
+   ],
+   [
+    "Deux régimes du mouvement ?",
+    "Régime initial (transitoire), puis régime permanent"
+   ]
+  ]
+ },
+ "pc18": {
+  "points": [
+   "$x=(v_0\\cos\\alpha)t$ ; $y=-\\frac12gt^2+(v_0\\sin\\alpha)t$, axe $y$ vers le haut, départ à l’origine.",
+   "Trajectoire : $y=-\\frac{g}{2v_0^2\\cos^2\\alpha}x^2+x\\tan\\alpha$.",
+   "Flèche : $\\frac{v_0^2\\sin^2\\alpha}{2g}$. Portée : $\\frac{v_0^2\\sin2\\alpha}{g}$."
+  ],
+  "trick": "Au sommet $v_y=0$. Au point de chute $y=0$.",
+  "trap": "Au sommet la vitesse n’est pas nulle : il reste $v_x=v_0\\cos\\alpha$.",
+  "method": [
+   "Projette sur $x$ et sur $y$.",
+   "Intègre avec les conditions initiales.",
+   "Élimine $t$ pour avoir la trajectoire.",
+   "Traduis la question : sommet, portée ou point donné."
+  ],
+  "cards": [
+   [
+    "Angle de portée maximale (sol horizontal) ?",
+    "$45°$"
+   ],
+   [
+    "Condition au sommet ?",
+    "$v_y=0$"
+   ],
+   [
+    "Nature du mouvement selon l’axe horizontal ?",
+    "Rectiligne uniforme"
+   ],
+   [
+    "Nature de la trajectoire ?",
+    "Une parabole"
+   ]
+  ]
+ },
+ "pc19": {
+  "points": [
+   "Force de Lorentz : $\\vec F=q\\vec v\\wedge\\vec B$, perpendiculaire à $\\vec v$, donc puissance nulle.",
+   "Si $\\vec v_0\\perp\\vec B$ : mouvement circulaire uniforme de rayon $R=\\frac{mv_0}{|q|B}$.",
+   "Déviation magnétique (petits angles) : $D_m\\approx\\frac{|q|BLl}{mv_0}$."
+  ],
+  "trick": "Trouve le sens de $\\vec F$ avec la main droite, puis inverse-le si $q<0$.",
+  "trap": "Le champ magnétique change la direction de la vitesse, pas sa valeur.",
+  "method": [
+   "Donne la direction, le sens et la valeur de $\\vec F$.",
+   "Écris la 2e loi dans la base de Frenet.",
+   "Montre que $v$ est constante, puis que $R$ est constant.",
+   "Calcule $R$ ou la déviation."
+  ],
+  "cards": [
+   [
+    "Rayon de la trajectoire ?",
+    "$R=\\frac{mv_0}{|q|B}$"
+   ],
+   [
+    "Travail de la force de Lorentz ?",
+    "Nul"
+   ],
+   [
+    "Période du mouvement circulaire ?",
+    "$T=\\frac{2\\pi m}{|q|B}$"
+   ],
+   [
+    "Unité du champ magnétique ?",
+    "Le tesla (T)"
+   ]
+  ]
+ },
+ "pc20": {
+  "points": [
+   "$Q_r<K$ : évolution dans le sens direct. $Q_r>K$ : sens inverse. $Q_r=K$ : équilibre.",
+   "Le système évolue pour que $Q_r$ tende vers $K$."
+  ],
+  "trick": "Calcule $Q_{r,i}$ avec les concentrations dans le mélange final, après dilution.",
+  "trap": "Oublier la dilution au moment du mélange fausse tout le calcul.",
+  "method": [
+   "Calcule les concentrations après mélange.",
+   "Calcule $Q_{r,i}$.",
+   "Compare à $K$.",
+   "Écris le sens d’évolution en une phrase complète."
+  ],
+  "cards": [
+   [
+    "$Q_{r,i}<K$ : quel sens ?",
+    "Le sens direct"
+   ],
+   [
+    "Critère d’équilibre ?",
+    "$Q_r=K$"
+   ],
+   [
+    "$Q_{r,i}>K$ : quel sens ?",
+    "Le sens inverse (indirect)"
+   ],
+   [
+    "Que vaut $Q_r$ en fin d’évolution ?",
+    "$K$"
+   ]
+  ]
+ },
+ "pc21": {
+  "points": [
+   "Anode : oxydation, pôle négatif de la pile. Cathode : réduction, pôle positif.",
+   "$Q=I\\Delta t=n(e^-)F$ avec $F\\approx9{,}65\\cdot10^4\\ \\text{C·mol}^{-1}$.",
+   "Le pont salin assure la neutralité électrique et ferme le circuit."
+  ],
+  "trick": "Astuce : Anode–Oxydation commencent par des voyelles, Cathode–Réduction par des consonnes.",
+  "trap": "Les électrons circulent dans les fils, jamais dans le pont salin.",
+  "method": [
+   "Trouve le sens d’évolution avec $Q_r$ et $K$, ou avec le pôle donné.",
+   "Écris la demi-équation à chaque électrode.",
+   "Fais le tableau d’avancement avec $n(e^-)$.",
+   "Calcule la variation de masse ou de concentration."
+  ],
+  "cards": [
+   [
+    "Où a lieu l’oxydation ?",
+    "À l’anode"
+   ],
+   [
+    "Quantité d’électricité ?",
+    "$Q=I\\Delta t=n(e^-)F$"
+   ],
+   [
+    "Sens du courant à l’extérieur de la pile ?",
+    "Du pôle positif vers le pôle négatif"
+   ],
+   [
+    "Une pile usée, c’est quoi ?",
+    "Une pile à l’équilibre, avec $Q_r=K$ et $I=0$"
+   ]
+  ]
+ },
+ "pc22": {
+  "points": [
+   "$F=G\\frac{Mm}{r^2}$ avec $r=R+h$.",
+   "Orbite circulaire : $v=\\sqrt{\\frac{GM}{r}}$ ; $T=2\\pi\\sqrt{\\frac{r^3}{GM}}$.",
+   "3e loi de Kepler : $\\frac{T^2}{r^3}=\\frac{4\\pi^2}{GM}$."
+  ],
+  "trick": "Géostationnaire : plan de l’équateur, même sens que la Terre, période d’environ 24 h.",
+  "trap": "$r$ part du centre de l’astre : ajoute le rayon à l’altitude.",
+  "method": [
+   "Choisis le référentiel galiléen (géocentrique ou héliocentrique).",
+   "Écris la 2e loi dans la base de Frenet.",
+   "Montre que le mouvement est uniforme.",
+   "Déduis $v$, puis $T$."
+  ],
+  "cards": [
+   [
+    "Vitesse d’un satellite ?",
+    "$v=\\sqrt{\\frac{GM}{R+h}}$"
+   ],
+   [
+    "3e loi de Kepler ?",
+    "$\\frac{T^2}{r^3}$ est constant pour un même astre central"
+   ],
+   [
+    "1re loi de Kepler ?",
+    "Les planètes décrivent des ellipses dont le Soleil occupe un foyer"
+   ],
+   [
+    "Direction de l’accélération en mouvement circulaire uniforme ?",
+    "Vers le centre de la trajectoire"
+   ]
+  ]
+ },
+ "pc23": {
+  "points": [
+   "$\\sum M_\\Delta(\\vec F)=J_\\Delta\\ddot\\theta$.",
+   "$v=R\\dot\\theta$ ; $a_t=R\\ddot\\theta$ ; $a_n=R\\dot\\theta^2$.",
+   "$\\ddot\\theta$ constante : $\\theta=\\frac12\\ddot\\theta t^2+\\dot\\theta_0t+\\theta_0$."
+  ],
+  "trick": "Fil et poulie : applique la 2e loi à la charge et la relation de rotation à la poulie, puis $a=R\\ddot\\theta$.",
+  "trap": "Si la poulie a une masse, la tension du fil n’est pas égale au poids de la charge accélérée.",
+  "method": [
+   "Isole chaque solide.",
+   "Applique $\\sum\\vec F=m\\vec a$ au solide en translation.",
+   "Applique $\\sum M_\\Delta=J_\\Delta\\ddot\\theta$ au solide en rotation.",
+   "Relie avec $a=R\\ddot\\theta$."
+  ],
+  "cards": [
+   [
+    "Relation fondamentale de la rotation ?",
+    "$\\sum M_\\Delta=J_\\Delta\\ddot\\theta$"
+   ],
+   [
+    "Accélération linéaire d’un point à la distance $R$ ?",
+    "$a_t=R\\ddot\\theta$"
+   ],
+   [
+    "Unité de $J_\\Delta$ ?",
+    "$\\text{kg·m}^2$"
+   ],
+   [
+    "Moment d’une force dont la droite d’action coupe l’axe ?",
+    "Nul"
+   ]
+  ]
+ },
+ "pc24": {
+  "points": [
+   "$\\ddot x+\\frac kmx=0$ ; $x=X_m\\cos\\left(\\frac{2\\pi}{T_0}t+\\varphi\\right)$.",
+   "$T_0=2\\pi\\sqrt{\\frac mk}$.",
+   "Force de rappel : $\\vec F=-kx\\,\\vec i$."
+  ],
+  "trick": "$\\varphi$ se trouve avec $x(0)$, et le signe de la vitesse à $t=0$ choisit entre $\\varphi$ et $-\\varphi$.",
+  "trap": "$T_0$ ne dépend pas de l’amplitude.",
+  "method": [
+   "Étudie d’abord l’équilibre.",
+   "Fais le bilan des forces en mouvement et projette.",
+   "Établis l’équation différentielle.",
+   "Identifie $T_0$, puis trouve $X_m$ et $\\varphi$."
+  ],
+  "cards": [
+   [
+    "Période propre masse-ressort ?",
+    "$T_0=2\\pi\\sqrt{\\frac mk}$"
+   ],
+   [
+    "Équation différentielle ?",
+    "$\\ddot x+\\frac kmx=0$"
+   ],
+   [
+    "Vitesse maximale de l’oscillateur ?",
+    "$v_{max}=\\frac{2\\pi}{T_0}X_m$"
+   ],
+   [
+    "Effet d’une masse 4 fois plus grande sur $T_0$ ?",
+    "$T_0$ est multipliée par $2$"
+   ]
+  ]
+ },
+ "pc25": {
+  "points": [
+   "Simple (petits angles) : $T_0=2\\pi\\sqrt{\\frac lg}$.",
+   "Pesant (petits angles) : $T_0=2\\pi\\sqrt{\\frac{J_\\Delta}{mgd}}$ avec $d=OG$.",
+   "Torsion : $\\ddot\\theta+\\frac{C}{J_\\Delta}\\theta=0$ ; $T_0=2\\pi\\sqrt{\\frac{J_\\Delta}{C}}$."
+  ],
+  "trick": "Écris $\\sin\\theta\\approx\\theta$ et précise : $\\theta$ en radians, petits angles.",
+  "trap": "Le pendule de torsion n’a pas besoin de l’approximation des petits angles.",
+  "method": [
+   "Fais le bilan des forces ou des couples.",
+   "Applique la relation fondamentale de la rotation.",
+   "Fais l’approximation si nécessaire.",
+   "Identifie $T_0$ dans l’équation."
+  ],
+  "cards": [
+   [
+    "Période du pendule de torsion ?",
+    "$T_0=2\\pi\\sqrt{\\frac{J_\\Delta}{C}}$"
+   ],
+   [
+    "La période du pendule simple dépend-elle de la masse ?",
+    "Non"
+   ],
+   [
+    "Couple de rappel du fil de torsion ?",
+    "$M=-C\\theta$"
+   ],
+   [
+    "Longueur du pendule simple synchrone d’un pendule pesant ?",
+    "$l=\\frac{J_\\Delta}{md}$"
+   ]
+  ]
+ },
+ "pc26": {
+  "points": [
+   "Électrolyse : transformation forcée, le générateur impose le sens inverse du sens spontané.",
+   "Anode : oxydation, reliée au pôle positif. Cathode : réduction, reliée au pôle négatif.",
+   "$n(e^-)=\\frac{I\\Delta t}{F}$."
+  ],
+  "trick": "Fais l’inventaire de toutes les espèces, eau comprise, avant d’écrire les réactions possibles.",
+  "trap": "Le signe de l’anode change entre pile et électrolyse, mais l’oxydation y reste.",
+  "method": [
+   "Fais l’inventaire des espèces.",
+   "Écris les réactions possibles à chaque électrode.",
+   "Utilise l’observation pour choisir.",
+   "Relie $n(e^-)=\\frac{I\\Delta t}{F}$ à la quantité formée."
+  ],
+  "cards": [
+   [
+    "Signe de l’anode en électrolyse ?",
+    "Positif"
+   ],
+   [
+    "$n(e^-)$ après une durée $\\Delta t$ ?",
+    "$\\frac{I\\Delta t}{F}$"
+   ],
+   [
+    "Différence entre pile et électrolyse ?",
+    "La pile est spontanée ; l’électrolyse est forcée par un générateur"
+   ],
+   [
+    "Une application de l’électrolyse ?",
+    "La recharge d’un accumulateur ou le dépôt d’un métal"
+   ]
+  ]
+ },
+ "pc27": {
+  "points": [
+   "$E_c=\\frac12mv^2$ ; $E_{pe}=\\frac12kx^2$ (référence à $x=0$).",
+   "Sans frottement : $E_m=\\frac12kX_m^2$ constante.",
+   "$\\Delta E_c=\\sum W(\\vec F)$."
+  ],
+  "trick": "À $x=0$ la vitesse est maximale : $v_{max}=X_m\\sqrt{\\frac km}$.",
+  "trap": "Le travail de la force de rappel est l’opposé de la variation de $E_{pe}$.",
+  "method": [
+   "Choisis la référence de l’énergie potentielle.",
+   "Écris $E_m=E_c+E_{pe}$.",
+   "Applique la conservation entre deux positions.",
+   "S’il y a frottement, $\\Delta E_m=W(\\vec f)$."
+  ],
+  "cards": [
+   [
+    "Énergie mécanique de l’oscillateur ?",
+    "$E_m=\\frac12kX_m^2$ sans frottement"
+   ],
+   [
+    "Où $E_c$ est-elle maximale ?",
+    "À la position d’équilibre"
+   ],
+   [
+    "Où $E_{pe}$ est-elle maximale ?",
+    "Aux positions extrêmes $x=\\pm X_m$"
+   ],
+   [
+    "Travail de la force de rappel de $x_1$ à $x_2$ ?",
+    "$\\frac12k(x_1^2-x_2^2)$"
+   ]
+  ]
+ },
+ "pc28": {
+  "points": [
+   "Pesant : $E_{pp}=mgz+C$ ; avec la référence en bas, $E_{pp}=mgd(1-\\cos\\theta)$.",
+   "Torsion : $E_{pt}=\\frac12C\\theta^2$. Énergie cinétique : $E_c=\\frac12J_\\Delta\\dot\\theta^2$.",
+   "Sans frottement, $E_m$ est constante."
+  ],
+  "trick": "Petits angles : $1-\\cos\\theta\\approx\\frac{\\theta^2}{2}$.",
+  "trap": "Choisis et écris l’état de référence avant toute énergie potentielle.",
+  "method": [
+   "Choisis la référence.",
+   "Exprime $z$ en fonction de $\\theta$.",
+   "Écris $E_m$ et utilise sa conservation.",
+   "Dérive $E_m$ pour retrouver l’équation différentielle."
+  ],
+  "cards": [
+   [
+    "Énergie potentielle de torsion ?",
+    "$\\frac12C\\theta^2$ (référence $\\theta=0$)"
+   ],
+   [
+    "Énergie cinétique de rotation ?",
+    "$\\frac12J_\\Delta\\dot\\theta^2$"
+   ],
+   [
+    "Vitesse angulaire maximale : à quelle position ?",
+    "À la position d’équilibre"
+   ],
+   [
+    "$z$ du centre d’inertie en fonction de $\\theta$ (origine en bas) ?",
+    "$z=d(1-\\cos\\theta)$"
+   ]
+  ]
+ },
+ "pc29": {
+  "points": [
+   "L’énergie de l’atome est quantifiée : $\\Delta E=h\\nu=\\frac{hc}{\\lambda}$.",
+   "Hydrogène : $E_n=-\\frac{13{,}6}{n^2}\\ \\text{eV}$.",
+   "Absorption : passage vers un niveau plus haut. Émission : vers un niveau plus bas."
+  ],
+  "trick": "$1\\ \\text{eV}=1{,}6\\cdot10^{-19}\\ \\text{J}$ : convertis avant d’utiliser $h$.",
+  "trap": "Un photon est absorbé seulement si son énergie correspond exactement à une transition, ou suffit pour ioniser.",
+  "method": [
+   "Place les niveaux sur un diagramme.",
+   "Calcule $\\Delta E$ entre les deux niveaux.",
+   "Convertis en joules.",
+   "Calcule $\\lambda=\\frac{hc}{\\Delta E}$ et donne son domaine."
+  ],
+  "cards": [
+   [
+    "Énergie d’un photon ?",
+    "$E=h\\nu=\\frac{hc}{\\lambda}$"
+   ],
+   [
+    "Énergie d’ionisation de H depuis l’état fondamental ?",
+    "$13{,}6$ eV"
+   ],
+   [
+    "Niveau fondamental de l’hydrogène ?",
+    "$n=1$, $E_1=-13{,}6$ eV"
+   ],
+   [
+    "Pourquoi un spectre d’émission est-il fait de raies ?",
+    "L’énergie de l’atome est quantifiée"
+   ]
+  ]
+ },
+ "pc30": {
+  "points": [
+   "Acide carboxylique + alcool $\\rightleftharpoons$ ester + eau : lente, limitée, athermique.",
+   "L’hydrolyse est la réaction inverse.",
+   "$K=\\frac{[\\text{ester}][\\text{eau}]}{[\\text{acide}][\\text{alcool}]}$ : ici l’eau n’est pas le solvant, donc elle compte."
+  ],
+  "trick": "Mélange équimolaire avec un alcool primaire : rendement d’environ 67 % et $K\\approx4$.",
+  "trap": "Chauffer accélère, mais ne change pas la limite de cette réaction athermique.",
+  "method": [
+   "Nomme et écris les formules semi-développées.",
+   "Dresse le tableau d’avancement.",
+   "Calcule $K$ ou $x_f$.",
+   "Compare la quantité formée au maximum possible."
+  ],
+  "cards": [
+   [
+    "Trois caractères de l’estérification ?",
+    "Lente, limitée, athermique"
+   ],
+   [
+    "Rendement avec un alcool primaire, mélange équimolaire ?",
+    "Environ 67 %"
+   ],
+   [
+    "Groupe caractéristique d’un ester ?",
+    "$R-COO-R'$"
+   ],
+   [
+    "Réaction inverse de l’estérification ?",
+    "L’hydrolyse"
+   ]
+  ]
+ },
+ "pc31": {
+  "points": [
+   "$r=\\frac{n_{exp}}{n_{max}}$.",
+   "Rendement amélioré : excès d’un réactif, ou élimination d’un produit.",
+   "Anhydride d’acide + alcool : réaction rapide et totale. Saponification : ester + $HO^-$, lente et totale."
+  ],
+  "trick": "Chauffage à reflux : on accélère sans perdre de matière, les vapeurs se condensent.",
+  "trap": "Un catalyseur augmente la vitesse, pas le rendement à l’équilibre.",
+  "method": [
+   "Écris l’équation avec le bon réactif.",
+   "Trouve le réactif limitant.",
+   "Calcule $n_{max}$, puis $r$.",
+   "Justifie le montage : reflux ou distillation."
+  ],
+  "cards": [
+   [
+    "Comment rendre l’estérification totale ?",
+    "Remplacer l’acide par son anhydride"
+   ],
+   [
+    "Rôle du chauffage à reflux ?",
+    "Accélérer la réaction sans perte de matière"
+   ],
+   [
+    "Produits de la saponification d’un ester ?",
+    "Un ion carboxylate et un alcool"
+   ],
+   [
+    "Équation générale avec un anhydride ?",
+    "Anhydride + alcool donne ester + acide carboxylique"
+   ]
+  ]
+ },
+ "svt0": {
+  "points": [
+   "La glycolyse a lieu dans le hyaloplasme, sans dioxygène : 1 glucose donne 2 pyruvates, 2 ATP et 2 NADH,H⁺.",
+   "En présence de O₂, le cycle de Krebs se déroule dans la matrice et la chaîne respiratoire dans la membrane interne des mitochondries.",
+   "Sans O₂, la fermentation donne de l’acide lactique, ou de l’éthanol et du CO₂."
+  ],
+  "trick": "Bilan du programme : environ 38 ATP par glucose en respiration, 2 ATP en fermentation.",
+  "trap": "La glycolyse est commune à la respiration et à la fermentation. Elle ne se passe pas dans la mitochondrie.",
+  "method": [
+   "Décris la courbe avec des valeurs.",
+   "Relie la variation à l’ajout d’une substance.",
+   "Nomme l’étape concernée : glycolyse, Krebs ou chaîne respiratoire.",
+   "Conclus par un bilan d’ATP."
+  ],
+  "cards": [
+   [
+    "Où se déroule le cycle de Krebs ?",
+    "Dans la matrice mitochondriale"
+   ],
+   [
+    "Quel est l’accepteur final des électrons de la chaîne respiratoire ?",
+    "Le dioxygène O₂, réduit en eau"
+   ],
+   [
+    "Rôle des sphères pédonculées ?",
+    "L’ATP synthase y phosphoryle l’ADP en ATP grâce au retour des H⁺ vers la matrice"
+   ],
+   [
+    "Bilan d’ATP de la fermentation pour un glucose ?",
+    "2 ATP"
+   ],
+   [
+    "Que donne l’oxydation d’un acétyl-CoA dans le cycle de Krebs ?",
+    "2 CO₂, 3 NADH,H⁺, 1 FADH₂ et 1 ATP"
+   ]
+  ]
+ },
+ "svt1": {
+  "points": [
+   "Le sarcomère, entre deux stries Z, est l’unité de contraction. Il contient actine et myosine.",
+   "Pendant la contraction, la bande claire I et la zone H se raccourcissent. La bande sombre A garde sa longueur.",
+   "Les ions Ca²⁺ libérés par le réticulum se fixent sur la troponine et dégagent les sites de fixation de la myosine sur l’actine."
+  ],
+  "trick": "Voies de régénération de l’ATP, de la plus rapide à la plus lente : phosphocréatine, fermentation lactique, respiration.",
+  "trap": "Les filaments ne raccourcissent pas : ils glissent les uns par rapport aux autres.",
+  "method": [
+   "Repère les phases du myogramme : latence, contraction, relâchement.",
+   "Compare les mesures avant et après l’effort.",
+   "Associe chaque voie de l’ATP à la durée de l’effort.",
+   "Conclus sur le rôle des ions Ca²⁺ et de l’ATP."
+  ],
+  "cards": [
+   [
+    "Quelle bande garde sa longueur pendant la contraction ?",
+    "La bande sombre A"
+   ],
+   [
+    "Rôle des ions Ca²⁺ ?",
+    "Ils se fixent sur la troponine et libèrent les sites de liaison de l’actine"
+   ],
+   [
+    "Différence entre tétanos parfait et imparfait ?",
+    "Parfait : fusion complète des secousses. Imparfait : fusion incomplète"
+   ],
+   [
+    "Trois phases d’une secousse musculaire ?",
+    "Latence, contraction, relâchement"
+   ],
+   [
+    "Unité structurale de la myofibrille ?",
+    "Le sarcomère"
+   ]
+  ]
+ },
+ "svt2": {
+  "points": [
+   "Nucléotide d’ADN : acide phosphorique, désoxyribose et une base (A, T, C ou G). A s’apparie avec T, C avec G.",
+   "La réplication est semi-conservative et a lieu en phase S de l’interphase.",
+   "Mitose : prophase, métaphase, anaphase, télophase. Une cellule 2n donne deux cellules 2n identiques."
+  ],
+  "trick": "Quantité d’ADN : elle double en phase S et revient à la valeur de départ en fin de mitose.",
+  "trap": "En anaphase de mitose, ce sont les chromatides qui se séparent, pas les chromosomes homologues.",
+  "method": [
+   "Identifie la phase avec la position des chromosomes.",
+   "Compte les chromosomes et les chromatides.",
+   "Relie à la quantité d’ADN sur la courbe.",
+   "Conclus : conservation de l’information génétique."
+  ],
+  "cards": [
+   [
+    "Que signifie « semi-conservative » ?",
+    "Chaque nouvelle molécule d’ADN garde un brin ancien et reçoit un brin nouveau"
+   ],
+   [
+    "Que se passe-t-il en métaphase ?",
+    "Les chromosomes s’alignent sur la plaque équatoriale"
+   ],
+   [
+    "Liaisons hydrogène entre C et G ?",
+    "Trois"
+   ],
+   [
+    "Que se passe-t-il en anaphase de mitose ?",
+    "Les chromatides de chaque chromosome se séparent et migrent vers les pôles"
+   ]
+  ]
+ },
+ "svt3": {
+  "points": [
+   "Transcription dans le noyau : l’ARN polymérase produit un ARNm complémentaire du brin transcrit, avec U à la place de T.",
+   "Traduction dans le cytoplasme : les ribosomes lisent l’ARNm codon par codon, de AUG à un codon stop.",
+   "Une mutation (substitution, délétion, addition) peut changer la protéine, donc le caractère."
+  ],
+  "trick": "Suis toujours le même chemin : brin transcrit, ARNm, codons, acides aminés, protéine, caractère.",
+  "trap": "Lis le tableau du code génétique avec les codons de l’ARNm, pas avec l’ADN.",
+  "method": [
+   "Écris l’ARNm à partir du brin transcrit.",
+   "Découpe en codons.",
+   "Lis les acides aminés dans le tableau.",
+   "Compare la version normale et la version mutée, puis explique le phénotype."
+  ],
+  "cards": [
+   [
+    "Codon d’initiation ?",
+    "AUG (méthionine)"
+   ],
+   [
+    "Quel est l’effet d’une délétion d’un seul nucléotide ?",
+    "Elle décale le cadre de lecture à partir de ce point"
+   ],
+   [
+    "Où se fait la traduction ?",
+    "Dans le cytoplasme, sur les ribosomes"
+   ],
+   [
+    "Trois types de mutations ponctuelles ?",
+    "Substitution, délétion, addition"
+   ]
+  ]
+ },
+ "svt4": {
+  "points": [
+   "La méiose : une réplication puis deux divisions. Une cellule 2n donne quatre cellules n.",
+   "Première division réductionnelle : séparation des homologues. Deuxième division équationnelle : séparation des chromatides.",
+   "Brassage intrachromosomique en prophase I, interchromosomique en anaphase I."
+  ],
+  "trick": "La fécondation rétablit la diploïdie et ajoute un brassage en réunissant deux gamètes au hasard.",
+  "trap": "Le crossing-over se produit entre chromatides de chromosomes homologues.",
+  "method": [
+   "Donne la formule chromosomique avant et après.",
+   "Identifie la phase avec un argument visible.",
+   "Trace l’évolution de la quantité d’ADN : $2q$, $4q$, $2q$, puis $q$.",
+   "Explique le brassage obtenu."
+  ],
+  "cards": [
+   [
+    "À quelle phase a lieu le brassage interchromosomique ?",
+    "Anaphase I"
+   ],
+   [
+    "À quelle phase a lieu le crossing-over ?",
+    "Prophase I"
+   ],
+   [
+    "Résultat de la méiose d’une cellule 2n ?",
+    "Quatre cellules haploïdes à n chromosomes"
+   ],
+   [
+    "Qu’est-ce qu’un bivalent (tétrade) ?",
+    "Deux chromosomes homologues appariés en prophase I"
+   ]
+  ]
+ },
+ "svt5": {
+  "points": [
+   "Un F1 homogène indique des parents de race pure (1re loi de Mendel).",
+   "F2 de monohybridisme : 3/4 et 1/4 avec dominance ; 1/4, 1/2, 1/4 avec codominance.",
+   "Test-cross 50 % et 50 % : l’individu testé est hétérozygote."
+  ],
+  "trick": "Des croisements réciproques aux résultats différents font penser à un gène lié au sexe.",
+  "trap": "2/3 et 1/3 en F2 indique un gène létal à l’état homozygote.",
+  "method": [
+   "Exploite la F1 : parents purs, dominance.",
+   "Vérifie si le gène est autosomal ou lié au sexe.",
+   "Écris les génotypes et l’échiquier.",
+   "Compare la théorie aux résultats."
+  ],
+  "cards": [
+   [
+    "Résultat 2/3 – 1/3 ?",
+    "Gène létal à l’état homozygote"
+   ],
+   [
+    "But du test-cross ?",
+    "Révéler le génotype d’un individu de phénotype dominant en le croisant avec un récessif"
+   ],
+   [
+    "Résultat F2 en codominance ?",
+    "1/4, 1/2, 1/4"
+   ],
+   [
+    "Qu’est-ce qu’un allèle ?",
+    "Une version d’un gène"
+   ]
+  ]
+ },
+ "svt6": {
+  "points": [
+   "F2 de dihybridisme avec gènes indépendants et dominance : 9/16, 3/16, 3/16, 1/16.",
+   "Test-cross : 4 phénotypes à 25 % indique des gènes indépendants ; des parentaux majoritaires indiquent des gènes liés.",
+   "Distance en centimorgans = pourcentage de recombinés au test-cross."
+  ],
+  "trick": "Trois gènes : la plus grande distance donne les deux gènes des extrémités.",
+  "trap": "Les recombinés sont les phénotypes minoritaires quand les gènes sont liés.",
+  "method": [
+   "Étudie chaque caractère séparément.",
+   "Regarde les proportions du test-cross.",
+   "Calcule le pourcentage de recombinés.",
+   "Place les gènes sur la carte factorielle."
+  ],
+  "cards": [
+   [
+    "1 cM correspond à ?",
+    "1 % de recombinaison"
+   ],
+   [
+    "Test-cross avec 4 × 25 % ?",
+    "Gènes indépendants"
+   ],
+   [
+    "Quel brassage donne les recombinés de gènes liés ?",
+    "Le brassage intrachromosomique, par crossing-over"
+   ],
+   [
+    "Conditions d’un test-cross ?",
+    "Croiser l’individu testé avec un double récessif"
+   ]
+  ]
+ },
+ "svt7": {
+  "points": [
+   "Solutions : tri, recyclage, compostage, méthanisation, incinération, décharge contrôlée.",
+   "Compostage : décomposition aérobie, donne un engrais. Méthanisation : décomposition anaérobie, donne du biogaz (CH₄).",
+   "Le lixiviat d’une décharge peut polluer la nappe phréatique."
+  ],
+  "trick": "Pour chaque méthode, prépare un avantage et un inconvénient.",
+  "trap": "Compostage avec O₂, méthanisation sans O₂ : ne les inverse pas.",
+  "method": [
+   "Décris le document avec des chiffres.",
+   "Donne l’effet sur la santé, l’environnement et l’économie.",
+   "Propose une solution adaptée au type de déchet.",
+   "Cite une limite de cette solution."
+  ],
+  "cards": [
+   [
+    "Différence entre compostage et méthanisation ?",
+    "Le premier est aérobie et donne du compost ; la seconde est anaérobie et donne du biogaz"
+   ],
+   [
+    "Qu’est-ce que le lixiviat ?",
+    "Le liquide chargé de polluants qui s’écoule des déchets"
+   ],
+   [
+    "Rôle du tri des déchets ?",
+    "Séparer les matériaux pour les recycler et valoriser la matière organique"
+   ],
+   [
+    "Gaz principal du biogaz ?",
+    "Le méthane CH₄"
+   ]
+  ]
+ },
+ "svt8": {
+  "points": [
+   "Effet de serre : des gaz (CO₂, CH₄, N₂O) retiennent une partie du rayonnement infrarouge.",
+   "Les CFC détruisent l’ozone stratosphérique, qui filtre les UV.",
+   "Pluies acides : SO₂ et NOₓ forment des acides avec l’eau."
+  ],
+  "trick": "Associe chaque problème à son gaz : réchauffement–CO₂, ozone–CFC, pluies acides–SO₂.",
+  "trap": "Le trou de la couche d’ozone et l’effet de serre sont deux phénomènes différents.",
+  "method": [
+   "Lis la tendance sur le graphique.",
+   "Compare l’évolution des deux grandeurs.",
+   "Explique le mécanisme.",
+   "Propose une mesure de réduction à la source."
+  ],
+  "cards": [
+   [
+    "Gaz responsables des pluies acides ?",
+    "SO₂ et oxydes d’azote NOₓ"
+   ],
+   [
+    "Rôle de la couche d’ozone ?",
+    "Absorber une grande partie des UV du soleil"
+   ],
+   [
+    "Trois gaz à effet de serre ?",
+    "CO₂, CH₄, N₂O"
+   ],
+   [
+    "Conséquence de la destruction de l’ozone ?",
+    "Plus d’UV au sol, avec un risque de cancers de la peau"
+   ]
+  ]
+ },
+ "svt9": {
+  "points": [
+   "Fission : un noyau lourd se divise. Fusion : des noyaux légers s’assemblent.",
+   "Loi de décroissance : $N=N_0e^{-\\lambda t}$ et $t_{1/2}=\\frac{\\ln 2}{\\lambda}$.",
+   "Les déchets sont classés selon leur activité et leur demi-vie, puis confinés ou stockés en profondeur."
+  ],
+  "trick": "Après $n$ demi-vies, il reste $\\frac{N_0}{2^n}$ noyaux.",
+  "trap": "Une longue demi-vie signifie que le danger dure, pas que l’activité est forte.",
+  "method": [
+   "Identifie le rayonnement ou l’isotope.",
+   "Utilise la demi-vie pour estimer la durée du danger.",
+   "Donne l’effet biologique.",
+   "Compare avantages et risques du nucléaire."
+  ],
+  "cards": [
+   [
+    "Reste après 3 demi-vies ?",
+    "$\\frac18$ de la quantité initiale"
+   ],
+   [
+    "Deux critères de classement des déchets radioactifs ?",
+    "L’activité et la demi-vie"
+   ],
+   [
+    "Effet des rayonnements sur les cellules ?",
+    "Ils peuvent provoquer des mutations de l’ADN"
+   ],
+   [
+    "Combustible courant de la fission ?",
+    "L’uranium 235"
+   ]
+  ]
+ },
+ "svt10": {
+  "points": [
+   "DBO₅ : O₂ consommé en 5 jours, à 20 °C et à l’obscurité, par les microorganismes. DCO : O₂ consommé par oxydation chimique.",
+   "L’indice biotique (1 à 10) se fonde sur les invertébrés de l’eau : plus il est élevé, meilleure est la qualité.",
+   "Eutrophisation : trop de nitrates et de phosphates, puis prolifération d’algues et manque de O₂."
+  ],
+  "trick": "DCO/DBO₅ faible : la pollution est surtout biodégradable.",
+  "trap": "Une DBO₅ élevée signale une eau polluée, pas une eau bien oxygénée.",
+  "method": [
+   "Repère le point de rejet sur le document.",
+   "Compare l’amont et l’aval.",
+   "Utilise deux indicateurs : O₂ dissous, DBO₅, nitrates ou indice biotique.",
+   "Conclus sur la qualité de l’eau."
+  ],
+  "cards": [
+   [
+    "Causes de l’eutrophisation ?",
+    "Excès de nitrates et de phosphates dans l’eau"
+   ],
+   [
+    "Que mesure la DBO₅ ?",
+    "Le O₂ consommé en 5 jours par les microorganismes pour dégrader la matière organique"
+   ],
+   [
+    "Que signifie un rapport DCO/DBO₅ élevé ?",
+    "Une pollution peu biodégradable"
+   ],
+   [
+    "Effet de l’eutrophisation sur le O₂ dissous en profondeur ?",
+    "Il diminue fortement"
+   ]
+  ]
+ },
+ "svt11": {
+  "points": [
+   "Subduction : la lithosphère océanique dense plonge ; volcanisme andésitique et prisme d’accrétion.",
+   "Obduction : la lithosphère océanique chevauche la croûte continentale, d’où les ophiolites.",
+   "Collision : affrontement de deux lithosphères continentales après fermeture de l’océan."
+  ],
+  "trick": "Indices : andésite pour la subduction, ophiolites pour un ancien océan, nappes de charriage pour la collision.",
+  "trap": "Une même chaîne peut porter les traces de plusieurs étapes.",
+  "method": [
+   "Relève les indices : séismes, volcans, roches, déformations.",
+   "Associe chaque indice à un phénomène.",
+   "Reconstitue l’ordre : subduction, obduction éventuelle, collision.",
+   "Fais un schéma légendé."
+  ],
+  "cards": [
+   [
+    "Que prouvent les ophiolites dans une chaîne ?",
+    "L’existence d’un ancien océan fermé"
+   ],
+   [
+    "Roche volcanique typique de la subduction ?",
+    "L’andésite"
+   ],
+   [
+    "Que montre le plan de Bénioff ?",
+    "Des foyers sismiques de plus en plus profonds : une plaque plonge"
+   ],
+   [
+    "Moteur principal de la subduction ?",
+    "La densité élevée de la lithosphère océanique âgée"
+   ]
+  ]
+ },
+ "svt12": {
+  "points": [
+   "Plis : déformation souple. Failles : déformation cassante.",
+   "Compression : plis et failles inverses, avec raccourcissement. Extension : failles normales.",
+   "Nappe de charriage : terrain déplacé sur de grandes distances par chevauchement."
+  ],
+  "trick": "Repère d’abord l’âge des couches : un terrain ancien sur un récent indique un chevauchement ou un pli renversé.",
+  "trap": "Une faille normale ne résulte pas d’une compression.",
+  "method": [
+   "Décris la structure : pli, faille, nappe.",
+   "Déduis la contrainte.",
+   "Donne l’ordre des événements.",
+   "Conclus sur le type de chaîne."
+  ],
+  "cards": [
+   [
+    "Contrainte à l’origine d’une faille inverse ?",
+    "La compression"
+   ],
+   [
+    "Différence entre pli et faille ?",
+    "Le pli est une déformation continue ; la faille est une cassure avec déplacement"
+   ],
+   [
+    "Faille normale : quelle contrainte ?",
+    "L’extension"
+   ],
+   [
+    "Qu’est-ce qu’une nappe de charriage ?",
+    "Un ensemble de terrains déplacé loin de son origine par chevauchement"
+   ]
+  ]
+ },
+ "svt13": {
+  "points": [
+   "Métamorphisme : transformation à l’état solide sous l’effet de P et T.",
+   "Subduction : haute pression, basse température (schiste bleu, éclogite). Collision : P et T moyennes à élevées. Contact : haute température, basse pression.",
+   "Un minéral index renseigne sur les conditions de formation."
+  ],
+  "trick": "Place l’assemblage de minéraux sur le diagramme P–T, puis lis le trajet de la roche.",
+  "trap": "S’il y a fusion, on n’est plus dans le métamorphisme seul : c’est l’anatexie.",
+  "method": [
+   "Décris la texture : schistosité ou foliation.",
+   "Relève les minéraux index.",
+   "Place l’assemblage dans le diagramme P–T.",
+   "Trace le trajet et nomme le contexte géodynamique."
+  ],
+  "cards": [
+   [
+    "Métamorphisme de la subduction ?",
+    "Haute pression et basse température"
+   ],
+   [
+    "Minéral typique du schiste bleu ?",
+    "Le glaucophane"
+   ],
+   [
+    "Qu’est-ce que la foliation ?",
+    "L’alternance de lits de minéraux clairs et sombres"
+   ],
+   [
+    "Facteurs du métamorphisme ?",
+    "La température et la pression"
+   ]
+  ]
+ },
+ "svt14": {
+  "points": [
+   "Anatexie : fusion partielle de roches de la croûte continentale, qui donne des migmatites puis un granite d’anatexie.",
+   "Granite intrusif : magma monté en place dans des roches plus froides, avec une auréole de métamorphisme de contact.",
+   "Le granite est grenu car il refroidit lentement en profondeur."
+  ],
+  "trick": "Limite progressive avec migmatite : anatexie. Limite nette avec auréole : intrusif.",
+  "trap": "Le gneiss est métamorphique, le granite est magmatique.",
+  "method": [
+   "Observe la limite du granite sur la carte.",
+   "Cherche une auréole ou une migmatite.",
+   "Choisis : intrusif ou d’anatexie.",
+   "Explique avec le solidus et le trajet P–T."
+  ],
+  "cards": [
+   [
+    "Qu’est-ce qu’une migmatite ?",
+    "Une roche mixte entre gneiss et granite, témoin d’une fusion partielle"
+   ],
+   [
+    "Indice d’un granite intrusif ?",
+    "Une limite nette et une auréole de métamorphisme"
+   ],
+   [
+    "Texture du granite ?",
+    "Grenue"
+   ],
+   [
+    "Que représente la courbe du solidus ?",
+    "La limite à partir de laquelle la roche commence à fondre"
+   ]
+  ]
+ }
+}

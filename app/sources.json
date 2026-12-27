@@ -1,0 +1,32 @@
+{
+  "math": [
+    "https://www.alloschool.com/course/mathematiques-2eme-bac-sciences-physiques-biof",
+    "https://www.alloschool.com/assets/documents/course-441/cadre-de-reference-de-l-examen-national-maths-sciences-experimentales.pdf"
+  ],
+  "pc": [
+    "https://www.alloschool.com/course/physique-et-chimie-2eme-bac-sciences-physiques-biof",
+    "https://pipc.ma/menu/2eme-bac-pc/",
+    "https://www.alloschool.com/assets/documents/course-422/cadre-de-reference-de-l-examen-national-physique-chimie-spc.pdf"
+  ],
+  "svt": [
+    "https://www.alloschool.com/course/sciences-de-la-vie-et-de-la-terre-svt-2eme-bac-sciences-physiques-biof",
+    "https://files.babobi.ma/library/bac2/svt/cadre-reference/cadre-reference-examen-national-2bac-svt-pc-option-fr-53.pdf"
+  ],
+  "english": [
+    "https://www.alloschool.com/course/anglais-2eme-bac-sciences-physiques"
+  ],
+  "philosophy": [
+    "https://www.alloschool.com/course/alflsfa-althania-bak-alom-fiziaiia"
+  ],
+  "arabic": [
+    "https://www.alloschool.com/course/allgha-alarbia-althania-bak-alom-fiziaiia?hl=ar",
+    "https://www.9rayti.com/doros/chapitre/%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%AD"
+  ],
+  "french": [
+    "https://www.alloschool.com/course/francais-2eme-bac-sciences-physiques",
+    "https://www.iik2.ma/v2/Fournitures/Lycee/3.pdf"
+  ],
+  "islam": [
+    "https://www.alloschool.com/course/altrbia-alislamia-althania-bak-alom-fiziaiia"
+  ]
+}

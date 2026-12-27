@@ -1,0 +1,22 @@
+name: Lesson or exam correction
+description: Flag an error in a lesson, formula, mark or worked solution
+title: "[Curriculum] "
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Subject, lesson ID or paper year, session and question
+    validations:
+      required: true
+  - type: textarea
+    id: reasoning
+    attributes:
+      label: Which step looks wrong and why?
+      description: Include a calculation or counterexample. Omit personal information.
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: Public reference or official marking guide if available
+      description: Do not upload private notes or scans of copyrighted material.

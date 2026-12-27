@@ -1,0 +1,22 @@
+name: Improvement
+description: Propose a change to a specific study or development workflow
+title: "[Proposal] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Who is affected and where do they get stuck today?
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Smallest useful change and alternatives considered
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: How could a reviewer verify success? Include privacy and accessibility considerations.
+    validations:
+      required: true

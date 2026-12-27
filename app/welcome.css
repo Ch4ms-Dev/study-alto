@@ -1,0 +1,36 @@
+.altoHome{background:var(--paper);color:color-mix(in srgb, var(--inkc) 93.3%, var(--paper));min-height:100vh;overflow-x:clip}
+.altoWidth{width:min(1140px,89%);margin:auto}
+.altoNav,.altoEnd,.altoDemoHead,.altoActions,.altoTool button{display:flex;align-items:center;justify-content:space-between}
+.altoNav{height:82px}.altoNav .brand{font-size:26px}
+.homeBack,.homeBack:hover,.altoHome .altoIn,.altoHome .altoTask,.altoTool button{background:transparent;color:color-mix(in srgb, var(--inkc) 91.8%, var(--paper));padding:0}
+.altoHome .altoIn{padding:11px 0}.altoIn:hover{text-decoration:underline;text-underline-offset:5px}
+.altoHero{isolation:isolate;position:relative;background:color-mix(in srgb, var(--inkc) 2%, var(--paper));border-block:1px solid color-mix(in srgb, var(--inkc) 7.5%, var(--paper))}
+.altoHero:before{content:"";position:absolute;inset:0;background:url(/atlas.webp) right bottom / auto 100% no-repeat;mask-image:linear-gradient(90deg,transparent 28%,black 73%);z-index:-1}
+.altoHero .altoWidth{padding-block:clamp(54px,5vw,80px) clamp(68px,7vw,100px)}
+.altoHome h1{font:400 clamp(64px,7.7vw,116px)/.98 var(--display);letter-spacing:-.065em;margin:24px 0}
+.altoHome h2{font:400 clamp(28px,2.6vw,38px)/1.15 var(--display);letter-spacing:-.045em;margin:0}
+.altoKicker{text-transform:uppercase;font-size:11px;letter-spacing:.135em;font-weight:650;color:color-mix(in srgb, var(--inkc) calc(66.7% + var(--boost)), var(--paper))}
+.altoHero p{font-size:clamp(16px,1.36vw,20px);max-width:min(455px,46vw);color:color-mix(in srgb, var(--inkc) calc(72.2% + var(--boost)), var(--paper));line-height:1.55;margin:0}
+.altoActions{margin-top:30px;justify-content:start;gap:28px;flex-wrap:wrap}
+.altoActions button:first-child{padding:15px 22px;background:color-mix(in srgb, var(--inkc) 93.3%, var(--paper));color:var(--paper);border-radius:9px}
+.altoActions button:first-child:hover{background:color-mix(in srgb, var(--inkc) 79.2%, var(--paper))}
+#preview{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:6%;padding:60px 0;scroll-margin-top:12px}
+.altoDemo{border:1px solid color-mix(in srgb, var(--inkc) 12.9%, var(--paper));border-radius:16px;padding:30px;box-shadow:0 12px 36px color-mix(in srgb, color-mix(in srgb, var(--inkc) 93.3%, var(--paper)) 7%, transparent);align-self:start}
+.altoDemoHead{gap:12px;flex-wrap:wrap}.altoDemoHead h2{margin-top:8px}.altoDemoHead span{font-weight:600}
+.altoMeter{margin:22px 0 9px;background:color-mix(in srgb, var(--inkc) 6.7%, var(--paper));border-radius:8px;overflow:hidden}
+.altoMeter i{display:block;height:6px;background:color-mix(in srgb, var(--inkc) 93.3%, var(--paper));transition:width .35s}
+.altoDemo>small{display:block;margin-bottom:15px}
+.altoHome .altoTask{display:grid;grid-template-columns:22px 46px 1fr auto;gap:2px 13px;align-items:center;width:100%;border-top:1px solid color-mix(in srgb, var(--inkc) 6.7%, var(--paper));padding:15px 0;text-align:start;font-weight:400;border-radius:0}
+.altoTask span:first-child{display:grid;place-items:center;border-radius:50%;border:1px solid color-mix(in srgb, var(--inkc) 26.7%, var(--paper));width:22px;height:22px;grid-row:1/3}
+.altoTask[aria-pressed=true] span:first-child{background:color-mix(in srgb, var(--inkc) 93.3%, var(--paper));color:var(--paper);border-color:var(--inkc)}
+.altoTask span svg{width:14px}.altoTask time,.altoTask span:last-child{grid-row:1/3;font-size:.86rem}
+.altoTask span:last-child{grid-column:4}.altoTask small,.altoTask b{grid-column:3;overflow-wrap:anywhere}
+.altoTask:hover,.altoTool button:hover{background:color-mix(in srgb, var(--inkc) 2.7%, var(--paper))}
+.altoTools h2{margin-bottom:20px}.altoTool{border-top:1px solid color-mix(in srgb, var(--inkc) 13.3%, var(--paper))}
+.altoTool button{width:100%;justify-content:start;border-radius:0;padding:15px 0;font-size:1rem;gap:12px}
+.altoTool button span{margin-inline-start:auto;font-size:20px;font-weight:400}
+.altoTool p{margin:0 0 18px;margin-inline-start:31px;color:color-mix(in srgb, var(--inkc) calc(66.7% + var(--boost)), var(--paper));line-height:1.55}
+.altoEnd{padding:25px 0;border-top:1px solid color-mix(in srgb, var(--inkc) 13.3%, var(--paper))}.altoEnd>span{font:22px var(--display);letter-spacing:-.05em}
+@media(max-width:820px){#preview{grid-template-columns:1fr;gap:40px;padding:36px 0}.altoHero:before{background-size:auto 76%;mask-image:linear-gradient(90deg,transparent 33%,black 95%)}}
+@media(max-width:620px){.altoNav{height:68px}.altoNav .brand{font-size:22px}.altoHero .altoWidth{padding:45px 0 165px}.altoHero:before{background-image:url(/atlas-small.webp);background-size:auto 215px;mask-image:linear-gradient(0deg,black 15%,transparent 42%)}.altoHero p{max-width:100%}.altoHome h1{font-size:clamp(43px,12.7vw,74px);margin:20px 0}.altoKicker{font-size:9px;letter-spacing:.1em}.altoActions{gap:8px 17px;margin-top:22px}.altoActions button{font-size:13px;gap:5px}.altoActions button:first-child{padding:13px}.altoDemo{padding:20px 15px}.altoHome .altoTask{grid-template-columns:22px 1fr auto;gap:4px 9px}.altoTask time{display:none}.altoTask small,.altoTask b{grid-column:2}.altoTask span:last-child{grid-column:3}.altoTask b{font-size:14px}.altoTask small{font-size:12px}}
+@media(prefers-reduced-motion:no-preference){.altoHero .altoWidth{animation:altoEnter .55s ease-out both}@keyframes altoEnter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}}

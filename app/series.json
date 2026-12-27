@@ -1,0 +1,216 @@
+{
+ "math0": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/limites-et-continuite-serie-d-exercices-1-4.pdf", "solution": "https://www.alloschool.com/assets/documents/course-438/limites-et-continuite-corrige-serie-d-exercices-1-4.pdf"},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/limites-et-continuite-serie-d-exercices-2-4.pdf", "solution": "https://www.alloschool.com/assets/documents/course-438/limites-et-continuite-corrige-serie-d-exercices-2-4.pdf"},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/limites-et-continuite-exercices-corriges-1.pdf", "inside": true}
+ ],
+ "math3": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/derivation-et-etude-des-fonctions-serie-d-exercices-1-2.pdf", "solution": "https://www.alloschool.com/assets/documents/course-438/derivation-et-etude-des-fonctions-corrige-serie-d-exercices-1-2.pdf"},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/derivation-et-etude-des-fonctions-exercices-non-corriges-3-4.pdf"},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/derivation-et-etude-des-fonctions-exercices-non-corriges-5-9.pdf"}
+ ],
+ "math5": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/suites-numeriques-serie-d-exercices-1-6.pdf", "solution": "https://www.alloschool.com/assets/documents/course-438/suites-numeriques-corrige-serie-d-exercices-1-6.pdf"},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/suites-numeriques-serie-d-exercices-2-2.pdf", "solution": "https://www.alloschool.com/assets/documents/course-438/suites-numeriques-corrige-serie-d-exercices-2-2.pdf"},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/suites-numeriques-serie-d-exercices-3-2.pdf", "solution": "https://www.alloschool.com/assets/documents/course-438/suites-numeriques-corrige-serie-d-exercices-3-2.pdf"},
+  {"kind": "national", "by": "Prof. Fayssal", "url": "https://www.fayssalmaths.com/app/download/18517337796/Examens+nationaux+corrig%C3%A9+Suites.pdf", "inside": true}
+ ],
+ "math6": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/fonctions-primitives-serie-d-exercices-1-4.pdf", "solution": "https://www.alloschool.com/assets/documents/course-438/fonctions-primitives-corrige-serie-d-exercices-1-2.pdf"},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/fonctions-primitives-serie-d-exercices-2-2.pdf", "solution": "https://www.alloschool.com/assets/documents/course-438/fonctions-primitives-corrige-serie-d-exercices-2.pdf"}
+ ],
+ "math7": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/fonctions-logarithmiques-serie-d-exercices-1-2.pdf", "solution": "https://www.alloschool.com/assets/documents/course-438/fonctions-logarithmiques-corrige-serie-d-exercices-1-2.pdf"},
+  {"kind": "national", "by": "Prof. Fayssal", "url": "https://www.fayssalmaths.com/app/download/18596624196/Examens+nationaux+corrig%C3%A9s+-+Logarithme+prof+fayssal.pdf", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/fonctions-logarithmiques-exercices-non-corriges-3-6.pdf"}
+ ],
+ "math8": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/nombres-complexes-1-serie-d-exercices-1-2.pdf", "solution": "https://www.alloschool.com/assets/documents/course-438/nombres-complexes-1-corrige-serie-d-exercices-1-2.pdf"},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/nombres-complexes-1-exercices-non-corriges-1-6.pdf"}
+ ],
+ "math9": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/fonctions-exponentielles-serie-d-exercices-1-4.pdf", "solution": "https://www.alloschool.com/assets/documents/course-438/fonctions-exponentielles-corrige-serie-d-exercices-1-2.pdf"},
+  {"kind": "national", "by": "Prof. Fayssal", "url": "https://www.fayssalmaths.com/app/download/18608362096/Examens+nationaux+corrig%C3%A9+exponentielle.pdf", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/fonctions-exponentielles-exercices-non-corriges-2-6.pdf"}
+ ],
+ "math10": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/nombres-complexes-2-serie-d-exercices-1-2.pdf", "solution": "https://www.alloschool.com/assets/documents/course-438/nombres-complexes-2-corrige-serie-d-exercices-1-2.pdf"},
+  {"kind": "national", "by": "Prof. Fayssal", "url": "https://www.fayssalmaths.com/app/download/18517338096/Examens+nationaux+corrig%C3%A9s+Nombres+Complexes.pdf", "inside": true}
+ ],
+ "math11": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/calcul-integral-serie-d-exercices-1-2.pdf", "solution": "https://www.alloschool.com/assets/documents/course-438/calcul-integral-corrige-serie-d-exercices-1-2.pdf"},
+  {"kind": "national", "by": "Prof. Fayssal", "url": "https://www.fayssalmaths.com/app/download/18517338996/Examens+nationaux+corrig%C3%A9+Int%C3%A9grale.pdf", "inside": true}
+ ],
+ "math12": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/equations-differentielles-exercices-corriges-1.pdf", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/equations-differentielles-exercices-non-corriges-1.pdf"}
+ ],
+ "math13": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/produit-scalaire-dans-l-espace-serie-d-exercices-1.pdf", "solution": "https://www.alloschool.com/assets/documents/course-438/produit-scalaire-dans-l-espace-corrige-serie-d-exercices-1.pdf"},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/produit-vectoriel-serie-d-exercices-1.pdf", "solution": "https://www.alloschool.com/assets/documents/course-438/produit-vectoriel-corrige-serie-d-exercices-1.pdf"},
+  {"kind": "national", "by": "Prof. Fayssal", "url": "https://www.fayssalmaths.com/app/download/18517339196/Examens+nationaux+corrig%C3%A9+G%C3%A9om%C3%A9trie.pdf", "inside": true}
+ ],
+ "math15": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/denombrement-serie-d-exercices-1-1.pdf", "solution": "https://www.alloschool.com/assets/documents/course-438/denombrement-corrige-serie-d-exercices-1-1.pdf"},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/probabilites-serie-d-exercices-1-4.pdf", "solution": "https://www.alloschool.com/assets/documents/course-438/probabilites-corrige-serie-d-exercices-1-4.pdf"},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-438/probabilites-serie-d-exercices-2-2.pdf", "solution": "https://www.alloschool.com/assets/documents/course-438/probabilites-corrige-serie-d-exercices-2-2.pdf"},
+  {"kind": "national", "by": "Prof. Fayssal", "url": "https://www.fayssalmaths.com/app/download/18517339596/Examens+nationaux+corrig%C3%A9+Probabilit%C3%A9.pdf", "inside": true}
+ ],
+ "pc0": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/ondes-mecaniques-progressives-serie-d-exercices-1-1.pdf", "solution": "https://www.alloschool.com/assets/documents/course-423/ondes-mecaniques-progressives-corrige-serie-d-exercices-1-1.pdf"},
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1P2okX7RrLbyJPSTwanZav1FNot-zhHYS/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/ondes-mecaniques-progressives-exercices-non-corriges-1-1.pdf"}
+ ],
+ "pc1": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/ondes-mecaniques-progressives-periodiques-serie-d-exercices-3-1.pdf", "solution": "https://www.alloschool.com/assets/documents/course-423/ondes-mecaniques-progressives-periodiques-corrige-serie-d-exercices-3-1.pdf"},
+  {"kind": "set", "by": "Prof. Elouardi", "url": "https://drive.google.com/file/d/10KviUvt6YOu-tEXprhC4Ng4i6T5rWVhT/view", "inside": true},
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1P2okX7RrLbyJPSTwanZav1FNot-zhHYS/view", "inside": true}
+ ],
+ "pc2": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/propagation-des-ondes-lumineuses-serie-d-exercices-1-1.pdf", "solution": "https://www.alloschool.com/assets/documents/course-423/propagation-des-ondes-lumineuses-corrige-serie-d-exercices-1-1.pdf"},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/propagation-des-ondes-lumineuses-serie-d-exercices-2-1.pdf", "solution": "https://www.alloschool.com/assets/documents/course-423/propagation-des-ondes-lumineuses-corrige-serie-d-exercices-2-1.pdf"},
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1P2okX7RrLbyJPSTwanZav1FNot-zhHYS/view", "inside": true}
+ ],
+ "pc5": [
+  {"kind": "set", "by": "Prof. Benaich", "url": "https://drive.google.com/file/d/1zC-V-ZI1hoyNuXr2_ik3C8gZS8_9TM5o/view", "inside": true},
+  {"kind": "set", "by": "Prof. Eddahby", "url": "https://drive.google.com/file/d/1uzOUzRwhziGriOqrZghf-NhOQkVUFWgk/view"},
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1bnhY5YU-vIkPn_c8oHlBeaE-9c2snTkO/view", "inside": true}
+ ],
+ "pc6": [
+  {"kind": "set", "by": "Prof. Chakir", "url": "https://drive.google.com/file/d/1NlxzDnU9lgvX-6NwpdxMx1GrosDyLJ2S/view", "inside": true},
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1bnhY5YU-vIkPn_c8oHlBeaE-9c2snTkO/view", "inside": true}
+ ],
+ "pc9": [
+  {"kind": "set", "by": "Prof. Sbiro", "url": "https://drive.google.com/file/d/1aD2CBYWB8BhZrNhx8YzxeuBujN6BM80B/view", "inside": true},
+  {"kind": "national", "by": "Prof. Badry", "url": "https://drive.google.com/file/d/13RSpGHUafpE4u_2fCvlMuJi3pLj2u8A_/view", "inside": true},
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1fuRbOHealfJ02BGL-QZoeCAjP4qBkZKc/view", "inside": true}
+ ],
+ "pc10": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/dipole-rl-exercices-corriges-1-1.pdf", "inside": true},
+  {"kind": "national", "by": "Prof. Badry", "url": "https://drive.google.com/file/d/13Tc1RwqNhFe9uAbTImBL8WqB1NjExlNd/view", "inside": true},
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1fuRbOHealfJ02BGL-QZoeCAjP4qBkZKc/view", "inside": true}
+ ],
+ "pc11": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/oscillations-libres-d-un-circuit-rlc-serie-serie-d-exercices-1-2.pdf", "solution": "https://www.alloschool.com/assets/documents/course-423/oscillations-libres-d-un-circuit-rlc-serie-corrige-serie-d-exercices-1-2.pdf"},
+  {"kind": "national", "by": "Prof. Badry", "url": "https://drive.google.com/file/d/1KSlDW0c5IbLVFBmlD_ieRmMnNVmyVkuD/view", "inside": true},
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1fuRbOHealfJ02BGL-QZoeCAjP4qBkZKc/view", "inside": true}
+ ],
+ "pc12": [
+  {"kind": "national", "by": "Prof. Badry", "url": "https://drive.google.com/file/d/1Zb1Z9mr9lbcyJOv8Pqivl68E2DdvEE9J/view", "inside": true},
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1fuRbOHealfJ02BGL-QZoeCAjP4qBkZKc/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/modulation-d-amplitude-exercices-non-corriges-1-1.pdf"}
+ ],
+ "pc3": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/transformations-lentes-et-transformations-rapides-serie-d-exercices-1-1.pdf", "solution": "https://www.alloschool.com/assets/documents/course-423/transformations-lentes-et-transformations-rapides-corrige-serie-d-exercices-1-1.pdf"},
+  {"kind": "set", "by": "Prof. Malouki", "url": "https://drive.google.com/file/d/1FYWt5dwkaEpMEHpFGunpj9mODyVjRtz0/view", "inside": true},
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1mGOdLIvoEX-qHlF0_4QmLbR9eCkAjw15/view", "inside": true}
+ ],
+ "pc4": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/suivi-temporel-d-une-transformation-chimique-vitesse-de-reaction-serie-d-exercices-1-1.pdf", "solution": "https://www.alloschool.com/assets/documents/course-423/suivi-temporel-d-une-transformation-chimique-vitesse-de-reaction-corrige-serie-d-exercices-1-1.pdf"},
+  {"kind": "set", "by": "Prof. Malouki", "url": "https://drive.google.com/file/d/1_gOg2DYRB50_-i4l-l8Xm2VODvc8EYCI/view", "inside": true},
+  {"kind": "national", "by": "Prof. Mhah", "url": "https://drive.google.com/file/d/1aMiEIcdkNOnlfT0u2aVtWZeBXkwtJ93B/view", "inside": true},
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1mGOdLIvoEX-qHlF0_4QmLbR9eCkAjw15/view", "inside": true}
+ ],
+ "pc7": [
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/13IIIQldfHoP2rDtHF5Xzh009eLCGjq4c/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/transformations-chimiques-s-effectuant-dans-les-2-sens-exercices-non-corriges-1-1.pdf"},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/transformations-chimiques-s-effectuant-dans-les-2-sens-exercices-non-corriges-2-1.pdf"}
+ ],
+ "pc8": [
+  {"kind": "set", "by": "Prof. Bimich", "url": "https://drive.google.com/file/d/1lcC-qSo36BaVLMflZcbFJvLHQaeJChnU/view", "inside": true},
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/13IIIQldfHoP2rDtHF5Xzh009eLCGjq4c/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/etat-d-equilibre-d-un-systeme-chimique-exercices-non-corriges-1-1.pdf"}
+ ],
+ "pc13": [
+  {"kind": "set", "by": "Prof. Sabor", "url": "https://drive.google.com/file/d/1X_VNDisGTFSIHed8HVEfSbGYklU8vpdd/view", "inside": true},
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/13IIIQldfHoP2rDtHF5Xzh009eLCGjq4c/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/transformations-liees-a-des-reactions-acide-base-exercices-non-corriges-1-1.pdf"}
+ ],
+ "pc14": [
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/13IIIQldfHoP2rDtHF5Xzh009eLCGjq4c/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/dosage-acido-basique-exercices-non-corriges-2-1.pdf"}
+ ],
+ "pc15": [
+  {"kind": "set", "by": "Prof. Baalla", "url": "https://drive.google.com/file/d/1_QpuAj3r6CzGxaK_6SdBBsE9mAW9u-ra/view", "inside": true},
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1cMGPJ_VVK_GMhcputcwFZ5qSlRFKXGum/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/lois-de-newton-exercices-non-corriges-1-1.pdf"}
+ ],
+ "pc16": [
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1cMGPJ_VVK_GMhcputcwFZ5qSlRFKXGum/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/chute-libre-verticale-d-un-solide-exercices-non-corriges-2-1.pdf"},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/chute-libre-verticale-d-un-solide-exercices-non-corriges-4.pdf"}
+ ],
+ "pc18": [
+  {"kind": "set", "by": "Prof. Zeggaoui", "url": "https://drive.google.com/file/d/1UFMKMKU06l3JQEp-PwWmTq6uydudJgjv/view", "inside": true},
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1cMGPJ_VVK_GMhcputcwFZ5qSlRFKXGum/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/mouvements-plans-exercices-non-corriges-1-1.pdf"}
+ ],
+ "pc22": [
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1Th2K42pQnSKjwgK7maBh4caivSPlSofS/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/mouvement-des-satellites-et-des-planetes-exercices-non-corriges-1-1.pdf"}
+ ],
+ "pc23": [
+  {"kind": "set", "by": "Prof. Baalla", "url": "https://drive.google.com/file/d/1rik99prUbYo6qq5j_1DaPk5fh1SG090p/view", "inside": true},
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1Th2K42pQnSKjwgK7maBh4caivSPlSofS/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/mouvement-de-rotation-d-un-solide-autour-d-un-axe-fixe-exercices-non-corriges-1-1.pdf"}
+ ],
+ "pc24": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/systemes-mecaniques-oscillants-exercices-corriges-1-1.pdf", "inside": true},
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1hQz8hdTobIx_18ZaSU3h61Z8DRbH6MoO/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/systemes-mecaniques-oscillants-exercices-non-corriges-1-1.pdf"},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/pendule-elastique-exercices-non-corriges-1-2.pdf"}
+ ],
+ "pc27": [
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1hQz8hdTobIx_18ZaSU3h61Z8DRbH6MoO/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/aspects-energetiques-des-oscillations-mecaniques-exercices-non-corriges-1-1.pdf"}
+ ],
+ "pc29": [
+  {"kind": "set", "by": "Prof. Chakir", "url": "https://drive.google.com/file/d/1C3AlvuPsD8Se1BQ8yasNVCvHoFNcdlY8/view", "inside": true},
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1tmVZaR4gKhlBipoos2ZHMVxP7fpLK6lI/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/atome-et-mecanique-de-newton-exercices-non-corriges-1-1.pdf"}
+ ],
+ "pc20": [
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1Q_j67Z-i8Dzvcuy44rYg04BP7dQ5yKX1/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/evolution-spontanee-d-un-systeme-chimique-exercices-non-corriges-1-1.pdf"}
+ ],
+ "pc21": [
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1Q_j67Z-i8Dzvcuy44rYg04BP7dQ5yKX1/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/transformations-spontanees-dans-les-piles-et-production-d-energie-exercices-non-corriges-1.pdf"},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/transformations-spontanees-dans-les-piles-et-production-d-energie-exercices-non-corriges-5.pdf"}
+ ],
+ "pc26": [
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1Q_j67Z-i8Dzvcuy44rYg04BP7dQ5yKX1/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/transformations-forcees-electrolyse-exercices-non-corriges-2-1.pdf"},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/transformations-forcees-electrolyse-exercices-non-corriges-5.pdf"}
+ ],
+ "pc30": [
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1OA_4wuNEkYpchZOACl7H_6zBUlKU6Xq-/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/reactions-d-esterification-et-d-hydrolyse-exercices-non-corriges-1-1.pdf"},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/reactions-d-esterification-et-d-hydrolyse-exercices-non-corriges-2-1.pdf"}
+ ],
+ "pc31": [
+  {"kind": "qcm", "by": "Prof. Chriki", "url": "https://drive.google.com/file/d/1OA_4wuNEkYpchZOACl7H_6zBUlKU6Xq-/view", "inside": true},
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-423/controle-de-l-evolution-d-un-systeme-chimique-exercices-non-corriges-1-4.pdf"}
+ ],
+ "svt0": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-399/consommation-de-la-matiere-organique-et-flux-d-energie-exercices-d-examens.pdf", "solution": "https://www.alloschool.com/assets/documents/course-399/consommation-de-la-matiere-organique-et-flux-d-energie-correction-des-exercices-d-examens.pdf"}
+ ],
+ "svt1": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-399/role-du-muscle-strie-squelettique-dans-la-conversion-de-l-energie-exercices-non-corriges.pdf"}
+ ],
+ "svt2": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-399/notion-de-l-information-genetique-exercices-non-corriges-2.pdf"}
+ ],
+ "svt3": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-399/notion-de-l-information-genetique-exercices-non-corriges-2.pdf"}
+ ],
+ "svt4": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-399/transmission-de-l-information-genetique-par-la-reproduction-sexuee-exercices-non-corriges-2.pdf"}
+ ],
+ "svt5": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-399/transmission-de-l-information-genetique-par-la-reproduction-sexuee-exercices-non-corriges-2.pdf"}
+ ],
+ "svt9": [
+  {"kind": "set", "by": "AlloSchool", "url": "https://www.alloschool.com/assets/documents/course-399/les-matieres-radioactives-et-l-energie-nucleaire-exercices.pdf", "solution": "https://www.alloschool.com/assets/documents/course-399/les-matieres-radioactives-et-l-energie-nucleaire-corriges-d-exercices.pdf"}
+ ]
+}

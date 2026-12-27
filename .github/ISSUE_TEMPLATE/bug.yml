@@ -1,0 +1,26 @@
+name: Bug report
+description: Describe a reproducible problem using synthetic data
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "For security issues use SECURITY.md. Remove account names, notes, codes, cookies and personal details."
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce on a local copy
+      placeholder: Include sample dates, times and time zone for planning issues.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Commit, browser, OS and Node version if relevant
+    validations:
+      required: true
